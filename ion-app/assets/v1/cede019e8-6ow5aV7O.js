@@ -1,0 +1,1 @@
+import{gl,kV}from"./vendor-frame-D-57CNVp.js";import{J9,N0}from"./shared-frame-DZwuy5f1.js";var wT=kV(function(){let $=J9(1);return N0($,0,0)||($[0]=gl("span",{className:"text-body text-secondary","aria-hidden":!0,"data-empty-cell":"",children:"\u2014"}))});export{wT};

@@ -1,0 +1,1 @@
+import{An,Gw}from"./vendor-frame-D-57CNVp.js";import{Ys}from"./shared-160-CCG7klEo.js";var tP=Ys(!1),$D=Ys([]),bd=Ys([]);function KG(e){Gw(()=>{if(!e)return;let t={name:e};return bd.set([...bd.read(),t]),()=>bd.set(bd.read().filter(e=>e!==t))},An(e))}export{$D,KG,bd,tP};

@@ -1,0 +1,1 @@
+import{El}from"./shared-160-CCG7klEo.js";function Fj(e,t,n=!1){e(El({id:n?"hvrgqq":"686iz9",intl:t}),{zoneKey:"tawny_lintel"})}function vP(e,t,n){e(El({id:"16s9lku",intl:t}),{answersPress:n,zoneKey:"tawny_lintel"})}export{vP as warnSessionTagsNotSaved,Fj as warnTaskTagsNotSaved};

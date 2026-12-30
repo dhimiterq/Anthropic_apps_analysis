@@ -1,0 +1,1 @@
+import{IR}from"./shared-160-CCG7klEo.js";import{Mc}from"./shared-1-ocX01mgy.js";async function Yi(e,t){let n=IR(e.length>100?8:50,void 0,()=>Mc("connectors.plugins_parse"));try{for(let[r,i]of e.entries()){let e=n.checkpoint();e&&await e,t(i,r)}}finally{n.dispose()}}export{Yi};

@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";import{yW}from"./shared-8-CUly25FG.js";function EJ(e){let $=J9(1),{entry:t,children:n}=e;return G1($,0,gl(yW,{zone:"page",entry:t===void 0?"connector_trouble_mark":t,offPage:!0,children:n}))}export{EJ};

@@ -1,0 +1,1 @@
+import{c9,tf}from"./vendor-frame-D-57CNVp.js";import{J9,N0,N2}from"./shared-frame-DZwuy5f1.js";import{Ah}from"./c81b81a95-D-ZxFlYp.js";function X8(e){let $=J9(4),{children:t,pageConfirms:n}=e,r=tf(null),i=Ah(r,n),a=N0($,0,0)||($[0]={"data-row-menu-focus-rescue":""});return N2($,1,t,i,0)||($[3]=c9("span",{ref:r,...a,className:"contents",onFocus:i,children:t}))}export{X8};

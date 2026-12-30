@@ -1,0 +1,1 @@
+import{BM}from"./cc8498a90-CrQv9k30.js";import{Lf}from"./ce5312527-Dp_x5w3X.js";var Q6=BM((e,t)=>{let n;return t==="sandbox"&&(n=Lf("#i"+e)),Lf(t==="sandbox"?n.nodes()[0].contentDocument.body:"body").select(`[id="${e}"]`)},"getDiagramElement");export{Q6};

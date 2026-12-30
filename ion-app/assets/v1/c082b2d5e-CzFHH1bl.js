@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import{yr}from"./shared-160-CCG7klEo.js";import"./shared-12-tj5Z8lNP.js";var hs=[5e3,15e3,45e3,12e4],Xn=null,t9=0;function XO(){Xn!==null||t9>=hs.length||(Xn=setTimeout(()=>{Xn=null,t9+=1,yr(),XO()},hs[t9]))}function yv(){Xn!==null&&(clearTimeout(Xn),Xn=null),t9=0}export{XO,yv};

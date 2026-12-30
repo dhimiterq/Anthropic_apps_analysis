@@ -1,0 +1,1 @@
+import{np}from"./shared-0-Daxxal_x.js";var Lf=globalThis["claude.simulator"]?.Simulator;function _9(e){var t=e===void 0?"ios":e,n=np();return Lf?.attach!==void 0&&n?.[t==="android"?"androidEmulator":"iosSimulator"]?.status==="supported"}export{Lf,_9};

@@ -1,0 +1,1 @@
+import{Zt,eK,ox}from"./vendor-frame-D-57CNVp.js";var SZ=eK(!1),l5=eK({});function bq(){let e=ox(SZ);return Zt(e)[0]}export{SZ,bq,l5};

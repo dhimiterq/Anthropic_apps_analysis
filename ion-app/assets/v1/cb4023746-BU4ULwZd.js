@@ -1,0 +1,1 @@
+var $h=/^[A-Z][A-Z0-9]+$/;function LZ(e){return/^[CDG][A-Za-z0-9]{8,11}$/.test(e)}export{$h,LZ};

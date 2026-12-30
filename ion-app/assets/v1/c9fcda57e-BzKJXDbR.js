@@ -1,0 +1,1 @@
+import{jj,oM}from"./shared-0-Daxxal_x.js";import{aB}from"./shared-26-7U12XN3i.js";var HP=new WeakSet;function nS(){let e=oM(uZ),t=aB();return e&&!t}function uZ(e){return jj(e,"tidal_willow_main")==="mountable"}export{HP,nS};

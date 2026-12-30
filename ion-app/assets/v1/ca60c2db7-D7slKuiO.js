@@ -1,0 +1,1 @@
+import"./shared-frame-DZwuy5f1.js";import"./shared-160-CCG7klEo.js";import{ck}from"./shared-1-ocX01mgy.js";function HM(e){return ck(e,{avoid:!0,nearWindowBottomOnly:!0,controlsOnly:!0})}function x$(e){let t=e.closest("section")?.querySelector("[data-settings-group-title]");return t?.setAttribute("tabindex","-1"),t??null}export{HM,x$};

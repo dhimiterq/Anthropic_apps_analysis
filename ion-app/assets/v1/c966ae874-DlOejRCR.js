@@ -1,0 +1,1 @@
+import{nR}from"./shared-160-CCG7klEo.js";import{CT}from"./vendor-all-0-BJH-1qz0.js";var KL=CT()(e=>({approvedAt:new Map,note:t=>e(e=>({approvedAt:new Map(e.approvedAt).set(t.toLowerCase(),Date.now())}))}));nR(()=>KL.setState({approvedAt:new Map}));export{KL};

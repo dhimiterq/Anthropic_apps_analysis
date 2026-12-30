@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import{a_,nV}from"./shared-160-CCG7klEo.js";var gP=nV(()=>({}));function F9(e){return a_(e)??e}export{F9,gP};

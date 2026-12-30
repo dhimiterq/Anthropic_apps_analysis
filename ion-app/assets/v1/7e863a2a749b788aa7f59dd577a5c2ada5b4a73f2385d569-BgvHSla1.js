@@ -1,0 +1,1 @@
+import{J9,N3}from"./shared-frame-DZwuy5f1.js";import{QM}from"./shared-0-Daxxal_x.js";import{WT}from"./shared-25-Df-9dCBE.js";import{Q5,Qn}from"./c60c36b3c-BbjLPLV-.js";console.assert("__eap_only__");function fR(){let $=J9(4),e=QM().artifacts.web_address,t=Q5(),n=WT();return N3($,0,e,n,t,r=>e||t&&n!==""?`${n??""}${Qn("/artifacts",r)}`:void 0)}export{fR as t};

@@ -1,0 +1,1 @@
+import{nh}from"./shared-160-CCG7klEo.js";var wc=nh(new Map);function aX(e,t="read"){var n=e.join("|"),r=wc.get(n)??{readMarks:0};wc.set(n,r);var i=r.readMarks;return e=>{if(t==="readMark")r.readMarks+=1;else if(r.readMarks!==i)return;r.snapshot=e}}export{aX,wc};

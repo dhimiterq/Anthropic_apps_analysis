@@ -1,0 +1,1 @@
+var kL=new Set(["assets.claude.ai","assets-proxy.anthropic.com"]);function xu(e){if(!e.startsWith("https://"))return!1;let t;try{t=new URL(e)}catch{return!1}return t.protocol==="https:"&&kL.has(t.hostname)&&t.port===""&&t.username===""&&t.password===""}export{kL,xu};

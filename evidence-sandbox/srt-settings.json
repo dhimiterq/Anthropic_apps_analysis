@@ -1,0 +1,48 @@
+{
+  "network": {
+    "allowedDomains": [
+      "registry.npmjs.org",
+      "npmjs.com",
+      "www.npmjs.com",
+      "npmjs.org",
+      "www.npmjs.org",
+      "yarnpkg.com",
+      "registry.yarnpkg.com",
+      "pypi.org",
+      "files.pythonhosted.org",
+      "pythonhosted.org",
+      "github.com",
+      "archive.ubuntu.com",
+      "security.ubuntu.com",
+      "api.anthropic.com",
+      "*.anthropic.com",
+      "anthropic.com",
+      "crates.io",
+      "index.crates.io",
+      "static.crates.io"
+    ],
+    "deniedDomains": [],
+    "allowLocalBinding": true,
+    "allowAllUnixSockets": true,
+    "mitmProxy": {
+      "socketPath": "/var/run/mitm-proxy.sock",
+      "domains": [
+        "*.anthropic.com",
+        "anthropic.com",
+        "*.claude.com",
+        "claude.com",
+        "*.frame.claudeusercontent.com",
+        "frame.claudeusercontent.com",
+        "*.frame.staging.claudeusercontent.com",
+        "frame.staging.claudeusercontent.com"
+      ]
+    }
+  },
+  "filesystem": {
+    "denyRead": ["/run/systemd/resolve", "/run/dbus"],
+    "allowWrite": ["/"],
+    "denyWrite": []
+  },
+  "javaAgentJarPath": "/usr/local/lib/node_modules_global/lib/node_modules/@anthropic-ai/sandbox-runtime/vendor/java-proxy-agent/srt-proxy-agent.jar",
+  "socatPath": "/usr/bin/socat"
+}

@@ -1,0 +1,1 @@
+import{Nl}from"./shared-160-CCG7klEo.js";import{Pl,_P,q2}from"./shared-1-ocX01mgy.js";function yK(e){return!_P()&&!Pl(e)&&q2(window.location.pathname)&&q2(Nl())}export{yK};

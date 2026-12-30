@@ -1,0 +1,3 @@
+(function (exports, require, module, __filename, __dirname) { "use strict";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:{},t="Error\n      at x ("+__filename+":1:1)";t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="b581a209-8305-4dd8-81a1-9808ec9ec599",e._sentryDebugIdIdentifier="sentry-dbid-b581a209-8305-4dd8-81a1-9808ec9ec599")})()}catch{}require("./index.chunk-f5nm5rfn.js");const e=require("./index.chunk-5xh687h2.js");exports.isRemotePolicyCaseFoldKillswitchOn=function(){return e.tgn("2227247507")};
+//# sourceMappingURL=index.chunk-h1rfpawz.js.map
+}).apply(this,arguments);

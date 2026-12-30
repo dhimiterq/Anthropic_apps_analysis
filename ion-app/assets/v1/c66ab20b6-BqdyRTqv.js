@@ -1,0 +1,1 @@
+import"./shared-160-CCG7klEo.js";var it=new Map,wx=new Set;function nP(){var e=null;for(let[t,n]of it)n||(e=t);return e}function Cp(e,t){if(it.get(e)!==!1)return t(),()=>void 0;let n=()=>{it.get(e)!==!1&&(wx.delete(n),t())};return wx.add(n),()=>{wx.delete(n)}}export{Cp,it,nP,wx};

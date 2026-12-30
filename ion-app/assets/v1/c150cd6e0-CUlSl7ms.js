@@ -1,0 +1,1 @@
+import{YY}from"./shared-1-ocX01mgy.js";import{GQ}from"./shared-31-BhJyYv_k.js";function _b(e){let t=YY.getState();t.setHostKey("local"),t.setWorker({type:"environment",id:"__local__"}),t.setViolinBow(!1),t.setRipplingQuicheLocal(!0),e&&GQ()}export{_b as placeDraftHere};

@@ -1,0 +1,1 @@
+import"./shared-160-CCG7klEo.js";import{Ik}from"./shared-19-2yWz2j55.js";function kn(e){return e.membersTruncated===!0||(e.members?.length??0)>1}function $s(e){return kn(e)||Ik(e)}function lB(e,t){return e?.isPrivate===!0&&e.membersWhole===!0&&e.members?.length===1&&t!==void 0&&e.members[0]?.accountUuid===t&&e.creatorAccountUuid===t}export{$s,kn,lB};

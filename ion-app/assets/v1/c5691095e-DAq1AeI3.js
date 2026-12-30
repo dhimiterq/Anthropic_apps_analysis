@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";function T6(e){let $=J9(1),{children:t}=e;return G1($,0,gl("ul",{role:"list",className:"flex w-full min-w-0 flex-col",children:t}))}export{T6};

@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";import{U0}from"./shared-160-CCG7klEo.js";function Bg(){return/\bVersion\/26\b/.test(navigator.userAgent)&&U0(navigator)==="macos"}var YS=eK(!1);export{Bg,YS};

@@ -1,0 +1,1 @@
+function rM(e){e!==null&&(e.focus({preventScroll:!0}),e.setSelectionRange(e.value.length,e.value.length))}export{rM};

@@ -1,0 +1,1 @@
+import{IE,Yp,it}from"./vendor-zod-B0qOzKqy.js";import"./shared-12-tj5Z8lNP.js";var i3=Yp(()=>it({start_hour:IE().int().min(0),end_hour:IE().int().max(24)}).refine(e=>e.start_hour<e.end_hour).nullish().transform(e=>e??null));export{i3};

@@ -1,0 +1,1 @@
+import{c9,ox}from"./vendor-frame-D-57CNVp.js";import{J1,J9,K2,N4}from"./shared-frame-DZwuy5f1.js";import{Vn}from"./shared-3-Cm9yW42Q.js";import{yW}from"./shared-8-CUly25FG.js";function Id(e){let $=J9(8),t,n;J1($,0,e)?({children:t,...n}=e,K2($,0,e,t,n)):(t=$[1],n=$[2]);let r=ox(Vn),i=!r&&t;return N4($,3,t,r,n,i,0)||($[7]=c9(yW,{...n,wants:r,fallback:i,children:t}))}export{Id};

@@ -1,0 +1,1 @@
+var KM=[["\u2018","'"],["\u2019","'"],["\u201C",'"'],["\u201D",'"']];function s3(e){let t=e;for(let[e,n]of KM)t=t.replaceAll(e,n);return t}export{s3};

@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";var _G=eK(null);export{_G};

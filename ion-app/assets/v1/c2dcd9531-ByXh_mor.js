@@ -1,0 +1,1 @@
+import{c1}from"./shared-160-CCG7klEo.js";import{E$}from"./shared-27-B_MzDGeF.js";import{fU}from"./ccf952bf8-DF4aV29L.js";function YW(e,t){let n=fU(t),{ready:r,offByAdmin:i}=E$(),a=c1("claude-ai:activity:get");return r?n&&i&&a:void 0}export{YW as useSmartReportsCardTargeting};

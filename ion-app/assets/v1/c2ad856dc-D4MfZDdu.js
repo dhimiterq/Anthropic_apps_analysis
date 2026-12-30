@@ -1,0 +1,1 @@
+import{Ri}from"./c643f6a6d-xlbhAnGf.js";import{Ko}from"./ce5d84642-CQUcXeJj.js";function iQ(e,t=Ko()){return Ri(t).resolveTheme(e)}export{iQ};

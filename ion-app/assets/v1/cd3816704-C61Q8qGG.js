@@ -1,0 +1,1 @@
+import{eK,ox}from"./vendor-frame-D-57CNVp.js";import"./cd5b53aea-CBt39S9K.js";import"./ca8b34310-CB0m1DNV.js";var Aw={total:0,subagents:0,others:0,othersKind:"task",...0},Z_=eK(new Map),WB=eK(Aw);function EJ(e=!0){return e?ox(WB):Aw}function TG(){return ox(Z_)}export{Aw,EJ,TG,WB,Z_};

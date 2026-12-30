@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{J9,N0}from"./shared-frame-DZwuy5f1.js";import{DL}from"./shared-3-Cm9yW42Q.js";import{Sx}from"./c0edbdfc8-1sfnJ_nY.js";function Zw(){let $=J9(1);return N0($,0,0)||($[0]=gl(Sx,{waiting:!0,children:gl(DL,{fill:!0})}))}export{Zw};

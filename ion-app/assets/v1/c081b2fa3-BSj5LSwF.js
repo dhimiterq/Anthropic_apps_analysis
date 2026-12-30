@@ -1,0 +1,1 @@
+import{An,R_,Se}from"./vendor-frame-D-57CNVp.js";import{J9,N0}from"./shared-frame-DZwuy5f1.js";import{Ys}from"./shared-160-CCG7klEo.js";import{gZ}from"./vendor-all-0-BJH-1qz0.js";function R$(){let $=J9(1);return N0($,0,0)||($[0]=Se("span","sr-only",An(" ",R_(gZ,"(opens in new tab)","yZs9WUVaoC"))))}var $e=Ys(null);export{$e,R$};

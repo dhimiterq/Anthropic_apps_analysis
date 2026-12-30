@@ -1,0 +1,1 @@
+import{R_,gl}from"./vendor-frame-D-57CNVp.js";import{J9,N0}from"./shared-frame-DZwuy5f1.js";import{gZ}from"./vendor-all-0-BJH-1qz0.js";import{Id}from"./ca72cfe90-ClbdYO2z.js";function lr(){let $=J9(1);return N0($,0,0)||($[0]=gl(Id,{zone:"settings",entry:"settings_section_not_loaded_line",offPage:!0,children:R_(gZ,"Couldn\u2019t load these settings.","5uB/CEIdc1")}))}export{lr};

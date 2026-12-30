@@ -1,0 +1,1 @@
+var Bk={pathname:"",why:""};function y8(e,t=""){Bk={pathname:e,why:t}}var fu=!1;function qk(e){fu=e}var p_=!1;function ds(e){p_=e}function yK(e,t){return t||(Bk.why||=e),t}export{Bk,ds,fu,p_,qk,y8,yK};

@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-160-CCG7klEo.js";import"./shared-3-Cm9yW42Q.js";import"./shared-0-Daxxal_x.js";function lr(){}function uZ(e){var{known:t,asking:n,approvals:r}=e;return t.length>0||n!==void 0||r!==void 0}export{lr,uZ};

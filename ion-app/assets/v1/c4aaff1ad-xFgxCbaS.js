@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";import{$J}from"./c3547e30a-CiiioU5H.js";function Pb(e){let $=J9(1),{isOpen:t,onClose:n,space:r}=e;return G1($,0,gl($J,{isOpen:t,onClose:n,space:r}))}export{Pb as FreePlanArchiveDialog};

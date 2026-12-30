@@ -1,0 +1,1 @@
+import{II}from"./shared-160-CCG7klEo.js";var $z=new Set(["inline","fullscreen","pip","sidebar"]);function dm(e){return $z.has(e)}function _B(e){let t=II(e)&&Object.hasOwn(e,"preferredDisplayMode")?e.preferredDisplayMode:void 0;return dm(t)?t:void 0}function l3(e,t){return _B(t?.ui)??_B(e)??_B(e?.experimental?.["anthropic/displayModes"])??_B(t?.openaiUi)}export{l3};

@@ -1,0 +1,1 @@
+function uC(e){return Fz(JSON.stringify(e))}function Fz(e){return e.replace(/[\x00-\x1f\x7f-\x9f\u2028\u2029]/gu,iP)}function iP(e){return e.split("").map(e=>`\\u${e.charCodeAt(0).toString(16).padStart(4,"0")}`).join("")}export{Fz,iP,uC};

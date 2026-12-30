@@ -1,0 +1,1 @@
+import{zX}from"./shared-160-CCG7klEo.js";import"./shared-0-Daxxal_x.js";import{GQ}from"./shared-1-ocX01mgy.js";import{xE}from"./shared-8-CUly25FG.js";zX(()=>void Reflect.deleteProperty(globalThis,"__artifactClicked"));function Yv(e){Object.assign(window,{__artifactClicked:{uuid:e?.toLowerCase(),at:Date.now(),micOn:()=>xE.read()||GQ.read()}})}export{Yv};

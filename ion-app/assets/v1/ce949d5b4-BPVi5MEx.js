@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";var JE=eK(!1),tE=()=>void 0;export{JE,tE};

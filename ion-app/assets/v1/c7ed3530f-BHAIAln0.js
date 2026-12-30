@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{u5}from"./frame-shell-combobox-DPa67BUZ.js";function rw(e){let $=J9(2);return N1($,0,e,0)||($[1]=c9(u5,{searchable:!1,...e}))}export{rw as LoadedCombobox};

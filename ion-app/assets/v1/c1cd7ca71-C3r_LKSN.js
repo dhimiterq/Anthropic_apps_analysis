@@ -1,0 +1,1 @@
+import{_3}from"./shared-160-CCG7klEo.js";function KF(e){return e instanceof _3&&(e.errorCode==="missing_client_attestation"||e.extra.reason==="missing_client_attestation")}export{KF};

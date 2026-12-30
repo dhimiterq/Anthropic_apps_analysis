@@ -1,0 +1,1 @@
+import{An,__}from"./vendor-frame-D-57CNVp.js";import{Ys}from"./shared-160-CCG7klEo.js";var JI=Ys(0);function i7(e){__(()=>{if(e)return JI.set(JI.read()+1),uZ},An(e))}function uZ(){return JI.set(JI.read()-1)}export{JI,i7};

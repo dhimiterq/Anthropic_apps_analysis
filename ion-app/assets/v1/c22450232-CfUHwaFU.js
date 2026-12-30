@@ -1,0 +1,1 @@
+function zk(e){return e==null||e===""}function Bw({manifest:e,userConfig:t}){if(!e.user_config)return!1;let n=t||{};for(let[t,r]of Object.entries(e.user_config))if(r.required){let e=n[t];if(zk(e)||Array.isArray(e)&&(e.length===0||e.some(zk)))return!0}return!1}export{Bw};

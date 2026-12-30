@@ -1,0 +1,1 @@
+import{nV}from"./shared-160-CCG7klEo.js";var h9=nV(()=>null);function U7(e){h9.set({...e,keptAt:Date.now()})}export{U7};

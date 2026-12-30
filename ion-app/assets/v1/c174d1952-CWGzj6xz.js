@@ -1,0 +1,1 @@
+import{l8}from"./shared-8-CUly25FG.js";import{_V}from"./c05afed0e-Btl-xR4i.js";function a6(e){var{wants:t,children:n}=e,r=_V();return l8("code.projects","dusty_canoe_notice","dusty_canoe_notice_unrecorded",t&&r,!0)&&n}export{a6};

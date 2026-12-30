@@ -1,0 +1,1 @@
+import{An,pd,yH}from"./vendor-frame-D-57CNVp.js";import{wx}from"./ce1b33027-DYjsfs55.js";var bD=new Map;function aT(e,t){return bD.set(e,t),queueMicrotask(wx.notify),()=>{bD.get(e)===t&&(bD.delete(e),queueMicrotask(wx.notify))}}function bT({screen:e}){let t=pd(t=>{let n=t?.closest('[role="dialog"]');return n?aT(n,e):void 0},An(e));return yH("span",{hidden:!0,ref:t})}export{bT};

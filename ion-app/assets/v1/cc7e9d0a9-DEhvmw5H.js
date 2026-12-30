@@ -1,0 +1,1 @@
+import{Ar,jh}from"./cbe4c2ce8-Bbli6PaI.js";var dJ=jh(),Wi=Ar(),Cw=function(){let e=this.data();(e.micromarkExtensions??=[]).push(dJ),(e.fromMarkdownExtensions??=[]).push(Wi)};export{Cw};

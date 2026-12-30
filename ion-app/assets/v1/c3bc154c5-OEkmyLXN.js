@@ -1,0 +1,1 @@
+import{f0}from"./shared-0-Daxxal_x.js";var QU=f0("built-in tool row");export{QU};

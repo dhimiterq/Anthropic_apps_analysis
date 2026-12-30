@@ -1,0 +1,1 @@
+import{AP,Ys,t$}from"./shared-160-CCG7klEo.js";import"./c02c2dab4-Cukr4u-I.js";function jp(){var{desktopHomePath:e}=window;return typeof e=="string"&&e!==""?e:void 0}var c3=Ys(jp());c3.read()===void 0&&Promise.resolve().then(()=>AP?.getSystemPath?.("home")).then(e=>c3.set(typeof e=="string"&&e?e:void 0)).catch(()=>void 0);function L7(){return t$(c3)}export{L7};

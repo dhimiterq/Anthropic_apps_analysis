@@ -1,0 +1,1 @@
+var ry;function uM(e){return ry=e,()=>{ry===e&&(ry=void 0)}}export{ry,uM};

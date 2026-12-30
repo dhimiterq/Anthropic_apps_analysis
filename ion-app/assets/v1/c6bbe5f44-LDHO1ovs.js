@@ -1,0 +1,1 @@
+import{Vy}from"./c13872c01-DgCvdu29.js";import{QO}from"./c845b7e54-BSQmKtwv.js";import{Zd}from"./c68bd827d-CCUbUOKi.js";function md(e){return e.kind==="file"&&QO(e)&&e.sizeBytes!==void 0&&(Vy(e.filename)?e.sizeBytes<=8388608:Zd(e.filename,e.sizeBytes))}export{md};

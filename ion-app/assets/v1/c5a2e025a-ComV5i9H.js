@@ -1,0 +1,1 @@
+function sa(e){return e==="bridge_environment_deleted"?"environment_deleted":e}export{sa};

@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{kK}from"./shared-frame-DZwuy5f1.js";import{Qv,pV}from"./shared-160-CCG7klEo.js";function e5(e,t){return t==="rtl"||Qv(e)&&!pV(e)?"auto":"ltr"}function xx({as:e="bdi",children:t,...n}){let r=kK();return c9(e,{...n,dir:e5(t??"",r),children:t})}export{e5,xx};

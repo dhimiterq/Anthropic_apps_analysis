@@ -1,0 +1,1 @@
+import{dh}from"./ce8acc63b-D-TslBw5.js";function NE(e){dh(e,[/\r?\n|\r/g,Th])}function Th(){return{type:"break"}}function No(){return function(e){NE(e)}}export{No};

@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";var RD;function UR(e){RD=e}export{RD,UR};

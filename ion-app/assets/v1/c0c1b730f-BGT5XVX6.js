@@ -1,0 +1,1 @@
+import"./ca12de480-BsfmYKYR.js";import"./cc87dc697-CDwgp54O.js";import"./cbe067dc6-CI7Ir9qb.js";var oz=new Map([["drive","Drive"],["docs","Docs"],["sheets","Sheets"],["slides","Slides"],["calendar","Calendar"]]);export{oz};

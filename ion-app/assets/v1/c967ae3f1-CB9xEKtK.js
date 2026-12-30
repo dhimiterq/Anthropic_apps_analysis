@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{J9,N3}from"./shared-frame-DZwuy5f1.js";import{BP}from"./shared-160-CCG7klEo.js";import{cn}from"./shared-1-ocX01mgy.js";import{rd}from"./shared-26-7U12XN3i.js";function Vp(e){let $=J9(4),{pending:t=null}=e,{orgAccessBlockedBy:n}=BP(),r=cn();return N3($,0,r,n,t,0)||($[3]=n||r?gl(rd,{}):t)}export{Vp};

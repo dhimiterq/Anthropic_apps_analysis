@@ -1,0 +1,1 @@
+import{a as ae}from"./c31ca4245-DL88fRA6.js";var Dp={...ae,token(e,t){return e.sol()&&(e.string=e.string.replace(/[\n\r\u2028\u2029]/g," ")),ae.token(e,t)}};export{Dp as toml};

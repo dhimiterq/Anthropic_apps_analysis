@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-160-CCG7klEo.js";import"./shared-0-Daxxal_x.js";import"./vendor-query-D2mvfL9R.js";var cG={claims:[]},R5=[400,403,409];function o_(e){return`/api/organizations/${e}/claude_in_slack/workspace_claims`}export{R5,cG,o_};

@@ -1,0 +1,1 @@
+import{SW}from"./shared-160-CCG7klEo.js";var wx=SW();wx.subscribe;export{wx};

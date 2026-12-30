@@ -1,0 +1,1 @@
+import{_T,gl}from"./vendor-frame-D-57CNVp.js";import{E4}from"./shared-frame-DZwuy5f1.js";import{M7}from"./shared-160-CCG7klEo.js";import{Ey}from"./shared-1-ocX01mgy.js";function iY(){return _T(Ey)}var fN=({type:e,children:t})=>{let{websiteBaseUrl:n}=M7(),r=iY()?.[e];return gl(E4,{external:!0,href:`${n}/legal/${r?`archive/${r}`:e}`,children:t})};export{fN,iY};

@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";var IN=M7(cy("count","{count, plural, one {# result} other {# results}}","rEhKa4Q0z/","noMatch","No results match \u201C{query}\u201D","b/FdbjZDpG","matching","{count, plural, one {# result} other {# results}} matching \u201C{query}\u201D","wYNwRcENpY"));export{IN};

@@ -1,0 +1,1 @@
+var ve=["messages-to-Claude","messages-that-start-a-new-session","questions to Claude"];function vt(e){return ve.includes(e)}export{ve,vt};

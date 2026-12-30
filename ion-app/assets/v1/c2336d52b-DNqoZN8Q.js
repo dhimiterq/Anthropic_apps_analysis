@@ -1,0 +1,1 @@
+function gE(e){return e.preventDefault()}export{gE};

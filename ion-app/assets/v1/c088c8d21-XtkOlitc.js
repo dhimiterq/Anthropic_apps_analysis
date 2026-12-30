@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{t as OA}from"./c4a12dbd9-uGNRmWw0.js";function P0(e){let $=J9(2);return N1($,0,e,0)||($[1]=c9(OA,{...e,iterations:1}))}export{P0 as FullPageArtMotion};import"./cc8fbca95-cxgAPyPq.js";

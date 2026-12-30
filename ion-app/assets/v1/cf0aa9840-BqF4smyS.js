@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";var So=M7(cy("personalLabel","Personal","NDx+B0BTac","personalDetail","Only you","yaicSElWIF","organizationLabel","Organization","K56Dims7Up","organizationDetailNamed","Everyone at {orgName}","sWEJ11mSJ5","organizationDetail","Everyone in your organization","St414FjUU3"));export{So};

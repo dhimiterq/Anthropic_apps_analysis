@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";import{qU}from"./shared-160-CCG7klEo.js";var nb=eK({});function DJ(e,t,n){try{t(n)}catch(t){qU("post_auth_observer_failed",t,{recovered:!0,extra:{callback:e}})}}export{DJ,nb};

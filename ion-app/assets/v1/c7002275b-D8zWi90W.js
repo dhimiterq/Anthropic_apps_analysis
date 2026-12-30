@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";var f3={fontSize:"2rem",lineHeight:1.2};export{f3};

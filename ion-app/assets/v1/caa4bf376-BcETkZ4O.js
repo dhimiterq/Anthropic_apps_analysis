@@ -1,0 +1,1 @@
+var xE=new WeakMap;function DR(e){let t=xE.get(e);t===void 0?xE.set(e,{count:1,was:e.disabled}):t.count+=1,e.disabled=!0;let n=!1;return()=>{let t=xE.get(e);n||t===void 0||(n=!0,--t.count,t.count===0&&(xE.delete(e),e.disabled=t.was))}}export{DR};

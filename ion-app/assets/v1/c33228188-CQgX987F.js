@@ -1,0 +1,1 @@
+import{$9,P_,it}from"./vendor-zod-B0qOzKqy.js";var Ae=it({message:P_(),buttonText:P_().optional(),buttonHref:P_().optional(),iconName:P_().optional(),pictogramName:P_().optional(),variant:$9(["main","neutral","warning","danger"]).optional()});export{Ae};

@@ -1,0 +1,1 @@
+import{BM}from"./cc8498a90-CrQv9k30.js";function o1(e,t){e.accDescr&&t.setAccDescription?.(e.accDescr),e.accTitle&&t.setAccTitle?.(e.accTitle),e.title&&t.setDiagramTitle?.(e.title)}BM(o1,"populateCommonDb");export{o1};

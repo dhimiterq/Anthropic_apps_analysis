@@ -1,0 +1,1 @@
+import{ip}from"./c06cf64bb-B8GcknxA.js";import{Bg}from"./c0d4bdf18-fboQiPW4.js";import{yy}from"./c1128a44c-BDLkMc_6.js";import{Bz}from"./ca8b34310-CB0m1DNV.js";function Q4(e){return"parent_tool_use_id"in e&&e.parent_tool_use_id?!1:e.type==="result"?!("isSyntheticResult"in e&&e.isSyntheticResult)&&!ip(e):yy(e)||Bg(e)&&Bz(e)===void 0}export{Q4};

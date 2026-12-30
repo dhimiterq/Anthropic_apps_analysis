@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import"./shared-0-Daxxal_x.js";import"./c4c776e93-0x4AzJHY.js";var Dv={vscode:{name:"VS Code"},cursor:{name:"Cursor"},zed:{name:"Zed"},windsurf:{name:"Devin Desktop"},xcode:{name:"Xcode"}};export{Dv};

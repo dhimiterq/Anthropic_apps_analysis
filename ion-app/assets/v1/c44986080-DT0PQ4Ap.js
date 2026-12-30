@@ -1,0 +1,1 @@
+import{RQ}from"./c29abee16-CcuoM9X3.js";var Ca=new class extends RQ{tokenize(e){return e.slice()}join(e){return e}removeEmpty(e){return e}};function RD(e,t,n){return Ca.diff(e,t,n)}export{RD};

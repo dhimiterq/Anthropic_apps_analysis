@@ -1,0 +1,1 @@
+import{R_,gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9,N0,fX}from"./shared-frame-DZwuy5f1.js";import{gZ}from"./vendor-all-0-BJH-1qz0.js";function hn(e){var $=J9(2),{size:t="sm"}=e,n=N0($,0,0)||($[0]=R_(gZ,"Ant only","7QT7WO8Wtz"));return G1($,1,gl(fX,{variant:"neutral",size:t,className:"in-data-plugin-pane:hidden",children:n}))}export{hn};

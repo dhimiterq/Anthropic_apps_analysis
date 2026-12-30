@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";var X$="28px",KN=eK(!1),HK=eK(void 0),lV=eK(void 0),Ve=eK(void 0);function HE(e){return/[,;\u02CC\u060C\u201A\u3001]/.test(e.normalize("NFKC"))}export{HE,HK,KN,Ve,X$,lV};

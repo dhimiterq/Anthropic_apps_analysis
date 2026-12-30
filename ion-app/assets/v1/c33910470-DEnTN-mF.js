@@ -1,0 +1,1 @@
+import{An,_T,__,eK}from"./vendor-frame-D-57CNVp.js";var kf=eK(!1);function Y_(){return _T(kf)}var t_=eK(null);function lF(e){let{requestId:t,children:n}=e,r=_T(t_);return __(()=>r?.(t),An(r,t)),n}export{Y_,kf,lF,t_};

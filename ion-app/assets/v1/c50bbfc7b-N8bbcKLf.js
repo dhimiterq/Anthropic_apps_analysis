@@ -1,0 +1,1 @@
+var iH=null;function We(e,t){iH={serverUuid:e,button:t,at:Date.now()}}function NE(){iH=null}export{NE,We,iH};

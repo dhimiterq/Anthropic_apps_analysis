@@ -1,0 +1,1 @@
+import{sD}from"./vendor-all-0-BJH-1qz0.js";var R4=sD({defaultMessage:"Couldn\u2019t load the message box.",id:"7YpxXt7MLt"});export{R4};

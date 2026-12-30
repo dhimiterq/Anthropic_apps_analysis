@@ -1,0 +1,1 @@
+import{J9,N2}from"./shared-frame-DZwuy5f1.js";import{z_}from"./shared-27-B_MzDGeF.js";import{S_}from"./c3547e30a-CiiioU5H.js";import{C1}from"./shared-18-CABtsjkM.js";function vf(){let $=J9(3),e=z_(),t=S_();return N2($,0,t,e,n=>t(n)==="rtl"&&!C1.test(n)?"rtl":e(n))}export{vf};

@@ -1,0 +1,1 @@
+import"./shared-frame-DZwuy5f1.js";import{cK}from"./shared-160-CCG7klEo.js";import"./shared-0-Daxxal_x.js";import"./shared-1-ocX01mgy.js";import"./shared-8-CUly25FG.js";import"./c0ebb27c3-Q-uMffxU.js";import"./c703f12bf-DVNAJBG6.js";var Jt=cK(()=>/^[\p{L}\p{N}][\p{L}\p{N} ._-]*$/u);export{Jt};

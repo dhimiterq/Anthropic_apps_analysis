@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";import{nV,nh}from"./shared-160-CCG7klEo.js";var aq=new WeakSet;function $g(e,t){e!=null&&(t?aq.add(e):aq.delete(e))}function vH(e){return aq.has(e)}var XM=nh(new Map),Wo=nh(new Map),Hi=!1;function Sy(e){Hi=!0;try{return e()}finally{Hi=!1}}var Le=nh(new Map),qc=nV(()=>void 0),f$=eK(void 0);export{$g,Hi,Le,Sy,Wo,XM,f$,qc,vH};

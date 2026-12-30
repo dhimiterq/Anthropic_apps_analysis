@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import"./shared-160-CCG7klEo.js";import{pC}from"./shared-1-ocX01mgy.js";function FA(e){e.tabIndex=-1,e.focus()}function YR(e){e&&pC(e)&&FA(e)}export{FA,YR};

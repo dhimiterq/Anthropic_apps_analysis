@@ -1,0 +1,1 @@
+import{An,VC,gl,hx}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{sE}from"./ce6c08226-CbUVFu8s.js";import{TO,zH}from"./c9a702318-CcpfIiA6.js";function Dw(e){var $=J9(2),{isIcon:t=!1}=e;return sE()?N1($,0,t,0)||($[1]=t?gl(zH,{}):VC(hx,An(" ",gl(TO,{})))):null}export{Dw};

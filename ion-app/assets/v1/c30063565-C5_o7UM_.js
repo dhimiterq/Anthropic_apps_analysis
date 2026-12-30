@@ -1,0 +1,1 @@
+import{An,VC,gl,hx}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{Dw}from"./cde75e6e1-6NOWVbA0.js";import{Gs}from"./c7c45fc60-CxoGAl3f.js";function fb(e){let $=J9(2),{inProject:t}=e;return N1($,0,t,0)||($[1]=t?VC(hx,An(" ",gl(Gs,{}))):gl(Dw,{}))}export{fb};

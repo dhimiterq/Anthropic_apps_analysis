@@ -1,0 +1,1 @@
+import{Kw}from"./vendor-frame-D-57CNVp.js";import{Zs}from"./shared-3-Cm9yW42Q.js";import{$z,IP}from"./shared-1-ocX01mgy.js";import{gP}from"./shared-18-CABtsjkM.js";function yT(){return!IP()||Zs.isSettled()}function bf(){return Kw(Zs.subscribe,yT)}var MQ=$z()?bf:()=>!0;function Nf(e){var t=gP(e);return MQ()&&t==="enter"}export{Nf,yT};

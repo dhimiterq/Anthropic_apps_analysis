@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";M7(cy("caption","Marketplace default","WPEOzL6fqi","item","Use marketplace default","gV0ojHSgzC","itemDescription","This marketplace\u2019s \u201CDefault access\u201D is \u201C{value}\u201D. This plugin will follow it again.","3FFKFHuNWd"));export{};

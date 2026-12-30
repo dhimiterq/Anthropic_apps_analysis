@@ -1,0 +1,1 @@
+var wV={"data-1p-ignore":!0,"data-lpignore":"true","data-bwignore":!0,"data-form-type":"other",...0},Fq={autoComplete:"off",spellCheck:!1,...wV,"data-gramm":"false","data-gramm_editor":"false","data-enable-grammarly":"false"};export{Fq,wV};

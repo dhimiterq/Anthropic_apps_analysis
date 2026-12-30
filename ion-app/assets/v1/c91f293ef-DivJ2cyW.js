@@ -1,0 +1,3 @@
+import{J9,N2}from"./shared-frame-DZwuy5f1.js";import{ht}from"./shared-160-CCG7klEo.js";import{jG}from"./shared-1-ocX01mgy.js";import{Un,xh}from"./shared-31-BhJyYv_k.js";import{U3}from"./shared-26-7U12XN3i.js";import{wb}from"./shared-22-D3VTegTt.js";import"./c2f0987c2-1-KJyt5-.js";import{Gy}from"./c96c83b98-DNf0KGXl.js";import{AD,kR}from"./shared-3-Cm9yW42Q.js";function p1(e){Un();var t=AD("epitaxy-draft"),n=t?.text?.trimEnd()??"";kR("epitaxy-draft",{...t,text:n.endsWith(e)?n:[n,e].filter(Boolean).join(`
+
+`),typedText:void 0},{supersedesMounted:!0})}function n6(){return ZR(wb()===!0,uZ)}function uZ(){return xh({kind:"local",folder:""})}function ZR(e,t){var $=J9(3),n=ht(),{usable:r}=U3();if(r&&!e)return N2($,0,t,n,e=>{t(),p1(Gy(e)),jG(),n.push("/epitaxy")})}export{ZR,n6};

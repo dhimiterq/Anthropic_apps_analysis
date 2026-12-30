@@ -1,0 +1,1 @@
+var XU=["admin_marketplace_plugins","remote_marketplace_plugins"],QN=["skills","org_skills"],E1=["orgInventory","orgInventoryItem"],F3=["plugins","remotePluginsInfinite"],aF=[...XU,...F3,...E1,"pluginDetail",...QN];[...aF],[...aF];export{E1,F3,QN,XU};

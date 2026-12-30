@@ -1,0 +1,1 @@
+import{Sx}from"./vendor-frame-D-57CNVp.js";var Tv=new Map;function qH(e,t){let n=JSON.stringify({locale:Sx(e),options:t}),r=Tv.get(n);if(r)return r;let i=new Intl.NumberFormat(e,t);return Tv.set(n,i),i}function xh(e,t,n){return e==null?"":qH(t,n).format(e)}function uz(e,t,n){return(e-t)*100/(n-t)}export{qH,uz,xh};

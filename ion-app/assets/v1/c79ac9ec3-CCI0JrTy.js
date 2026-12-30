@@ -1,0 +1,1 @@
+import{P_}from"./vendor-zod-B0qOzKqy.js";import{eK}from"./vendor-frame-D-57CNVp.js";import"./shared-160-CCG7klEo.js";P_().catch(""),eK(!1);function Ix(e,t){let n=e.toLowerCase(),r=t.toLowerCase();return n.startsWith("*.")?r.endsWith(n.slice(1)):r===n}export{Ix};

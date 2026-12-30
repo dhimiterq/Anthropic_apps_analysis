@@ -1,0 +1,1 @@
+import{sD}from"./vendor-all-0-BJH-1qz0.js";function YT(e){return`/directory/${encodeURIComponent(e)}`}var w6=sD({defaultMessage:"Manage org plugins",id:"8rB3UqXJTO"});export{YT,w6};

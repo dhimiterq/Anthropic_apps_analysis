@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";import{vD}from"./frame-shell-comments-CF28IcAg.js";function i8(e){var $=J9(1),{note:t,field:n,keep:r,onKeep:i}=e;return G1($,0,gl(vD,{value:t,canSubmit:!0,onSubmit:i,editor:n,sendAction:r}))}export{i8 as ElementNoteBox};import"./frame-shell-pills-Bv72YNAB.js";

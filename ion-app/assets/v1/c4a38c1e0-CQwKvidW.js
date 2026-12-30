@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";var EW=M7(cy("auto","System","ghSj3dz9nV","light","Light","A0UsqIrpdq","dark","Dark","BX2/DcCVek"));export{EW};

@@ -1,0 +1,1 @@
+var U4='[class*="anchor-name:--second-header"]';function O1(e){return!e.matches(`${U4}, [data-pane-rows-below-first] *`)&&kG(e)}function kG(e){return e.checkVisibility?.({visibilityProperty:!0})!==!1&&!(Number(getComputedStyle(e).zIndex)<0)}export{O1,U4,kG};

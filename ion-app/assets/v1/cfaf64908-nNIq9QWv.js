@@ -1,0 +1,1 @@
+import{be,yh}from"./ceff75ef7-D0qPDuVA.js";function Lu(e){let t=e instanceof Error?e.cause:void 0;throw t instanceof yh&&(t.code===be.DeadlineExceeded||t.cause instanceof TypeError)?t:e}export{Lu};

@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J2,J9,K2}from"./shared-frame-DZwuy5f1.js";import{Kc,XD}from"./c59c32499-CKhudoRt.js";function kx(e){var $=J9(3),t=Kc("code",!0);return J2($,0,t,e)?K2($,0,t,e,t?c9(XD,{draw:t,atCaret:!0,...e}):null):$[2]}export{kx as SuggestedTaskMessageMic};

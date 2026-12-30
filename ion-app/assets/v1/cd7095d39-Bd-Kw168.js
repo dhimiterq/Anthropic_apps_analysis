@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-160-CCG7klEo.js";var $3=(1n<<64n)-1n,iL=new TextEncoder,XI=Date.UTC(9999,0,1);export{$3,XI,iL};

@@ -1,0 +1,1 @@
+import{hv,sC}from"./shared-160-CCG7klEo.js";var w0=new Set(["TodoWrite","TaskCreate","TaskUpdate","TaskGet","TaskList","TaskStop"]);function RY(e){return sC(e)?e:null}function cE(e){if(RY(e))return"taskId"in e?hv(e.taskId):hv(e.id)??hv(e.task_id)}export{RY,cE,w0};

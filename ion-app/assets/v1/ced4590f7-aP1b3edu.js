@@ -1,0 +1,1 @@
+import{zX}from"./shared-160-CCG7klEo.js";import"./cc4f63639-DW0a7Cc4.js";import"./c2f7df145-CJ-HmozK.js";var FX;function y_(e){FX=e}var Q$=new Map;zX(()=>{for(let e of Q$.values())e3(e),e.last=null});function KE(e){e.over=!0,clearTimeout(e.expiry),clearTimeout(e.silence),clearTimeout(e.grace)}function e3(e){e.live!==null&&(KE(e.live),e.live=null)}export{FX,KE,Q$,y_};

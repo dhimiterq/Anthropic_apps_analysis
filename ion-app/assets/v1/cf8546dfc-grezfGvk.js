@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";import{wE}from"./shared-19-2yWz2j55.js";function k9(e){let $=J9(1),{onCancel:t,onDiscard:n}=e;return G1($,0,gl(wE,{open:!0,onOpenChange:t,onDiscard:n}))}export{k9 as SettingsPluginsPageLeaveConfirmation};

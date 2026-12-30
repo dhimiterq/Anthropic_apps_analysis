@@ -1,0 +1,1 @@
+import{vu}from"./shared-1-ocX01mgy.js";function uk(e){return e.remoteStreamFirstPassComplete&&vu(e)&&!e.remoteStreamEndedBeforeConnectionStates}function Ku(e){return uk(e)&&!e.remoteStreamProbesWithoutVerdict}export{Ku,uk};

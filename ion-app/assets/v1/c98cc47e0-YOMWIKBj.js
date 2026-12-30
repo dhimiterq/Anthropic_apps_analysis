@@ -1,0 +1,1 @@
+import"./shared-160-CCG7klEo.js";function ps(e,t,n){return["cc-channel-thread",e,t,n??""]}var zm=["open","copy","prompt","press","toggle","fold"],kt=["kit_load","kit_draw"],hO=new Map([["uimk:drawn",{drawn:!0}],["viz:cards:load-error",{failed:"kit_load"}],["uimk:limit",{failed:"kit_draw"}],...zm.map(e=>[`uimk:action:${e}`,{pressed:e}])]);export{hO,kt,ps,zm};

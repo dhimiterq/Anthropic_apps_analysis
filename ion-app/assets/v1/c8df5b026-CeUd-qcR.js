@@ -1,0 +1,1 @@
+import{cb}from"./shared-frame-DZwuy5f1.js";import{hI}from"./c09f6b4e5-Cd-hAJGD.js";var GZ={coordinateGetter:hI,get scrollBehavior(){return cb()?"instant":"smooth"}};export{GZ};

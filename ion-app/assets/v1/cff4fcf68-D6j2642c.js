@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{h2}from"./shared-18-CABtsjkM.js";import{bj}from"./shared-19-2yWz2j55.js";var hE=h2.__built("cai_warm_petal");function Wc(){return bj(uZ)?gl(hE,{part:"probe",gatedFallback:null}):null}function uZ(e){return e.decidesTab}export{Wc};

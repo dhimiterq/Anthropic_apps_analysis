@@ -1,0 +1,1 @@
+import{An,Gw,Kw,eK}from"./vendor-frame-D-57CNVp.js";import{gk,sT,ut}from"./shared-0-Daxxal_x.js";function k9(e){return ut.subscribe(e)}function CK(){return sT}var km=eK(void 0);function ve(e){let t=e===void 0||e,n=Kw(k9,CK);return Gw(()=>{t&&gk()},An(t)),t?n:void 0}export{km,ve};

@@ -1,0 +1,1 @@
+import{I6,P_,Yp,it,yP}from"./vendor-zod-B0qOzKqy.js";import{ce}from"./shared-160-CCG7klEo.js";var ft="persisted.mcp-app-local-sessions",QQ=Yp(()=>I6(P_(),it({accountUuid:P_(),orgUuid:P_(),deleted:yP()})));function aZ(){return ce("localStorage",ft,e=>QQ.safeParse(e).data)??{}}export{aZ,ft};

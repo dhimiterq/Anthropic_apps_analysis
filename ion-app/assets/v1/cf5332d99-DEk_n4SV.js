@@ -1,0 +1,1 @@
+import{yB}from"./shared-27-B_MzDGeF.js";async function O8({sessionId:e,prompt:t="",model:n,selectedFiles:r,mainChat:i}){await(await yB({timeoutMs:1e4}))({...i,sessionId:e,message:t,model:n,userSelectedFiles:r,sessionType:"main_chat",requiresLocalSession:!0})}export{O8 as startMainChat};

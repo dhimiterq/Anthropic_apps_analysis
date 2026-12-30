@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{ZM,gg}from"./cae5580c9-aTOyvcXv.js";function rW(){let $=J9(2),e=ZM();return e?N1($,0,e,0)||($[1]=gl(gg,{surface:"signed_in",props:e})):null}export{rW as AfterSignInSlot};

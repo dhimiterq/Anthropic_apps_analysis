@@ -1,0 +1,1 @@
+var l5=Object.defineProperty,BM=(e,t)=>l5(e,"name",{value:t,configurable:!0}),qj=(e,t)=>{for(var n in t)l5(e,n,{get:t[n],enumerable:!0})};export{BM,qj};

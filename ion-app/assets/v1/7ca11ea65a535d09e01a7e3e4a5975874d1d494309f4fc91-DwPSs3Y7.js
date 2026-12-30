@@ -1,0 +1,1 @@
+console.assert("__eap_only__");var nQ=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/,$i="local_task_";function iS(e){return nQ.test(e)?`${$i}${e}`:void 0}function om(e){return EQ(e)?e.slice(11):void 0}function EQ(e){return e.startsWith($i)&&nQ.test(e.slice(11))}export{om as i,EQ as n,iS as r,nQ as t};

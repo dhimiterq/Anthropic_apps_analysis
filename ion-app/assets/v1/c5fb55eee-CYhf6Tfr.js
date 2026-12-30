@@ -1,0 +1,1 @@
+import{tg}from"./shared-160-CCG7klEo.js";import{$N,x1}from"./shared-0-Daxxal_x.js";function q_(e,t){let n=["memory_settings",{orgUuid:t}];try{return e.getQueryData(n)?.memory_mode!=="off"&&!tg()&&!$N()&&!x1()}catch{return!1}}export{q_ as cardinalUnfocusedCheck};

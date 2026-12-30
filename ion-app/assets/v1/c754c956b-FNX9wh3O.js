@@ -1,0 +1,1 @@
+import"./cc4f63639-DW0a7Cc4.js";var FF=Symbol("inheritedEntries.stamps");function pA(e){return e?.spawnedFrom?.btw===!0?e.createdAt:void 0}export{FF,pA};

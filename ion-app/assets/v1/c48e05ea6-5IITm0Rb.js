@@ -1,0 +1,1 @@
+var vA=()=>!1;export{vA};

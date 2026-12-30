@@ -1,0 +1,1 @@
+import{gl}from"./vendor-frame-D-57CNVp.js";import{Fe}from"./cc83549c5-C87s73pv.js";import{TO,zH}from"./c9a702318-CcpfIiA6.js";function Ew(){return Fe()?gl(zH,{}):gl(TO,{})}export{Ew};

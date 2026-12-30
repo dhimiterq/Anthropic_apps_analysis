@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";var Zy=eK("app");export{Zy};

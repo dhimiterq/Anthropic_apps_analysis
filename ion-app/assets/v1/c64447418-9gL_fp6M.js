@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{CT,M7}from"./vendor-all-0-BJH-1qz0.js";import{Hg}from"./shared-18-CABtsjkM.js";import{Jc}from"./shared-1-ocX01mgy.js";var m4=e=>Jc()?.signMovedTo(e),Zi=M7(cy("name","Ask Claude","hBtzgzARri")),M4=Hg(),Po=M4.boundStore,hM=M4.useBoundStore,md=Hg(),qv=md.useBoundStore,S1=md.boundStore,iL=CT(()=>[]);export{Po,S1,Zi,hM,iL,m4,qv};

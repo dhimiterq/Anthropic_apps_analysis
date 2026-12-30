@@ -1,0 +1,1 @@
+import{b0}from"./shared-0-Daxxal_x.js";function a0(){b0("frame_artifact_drawer")?.preload("direct")}export{a0};

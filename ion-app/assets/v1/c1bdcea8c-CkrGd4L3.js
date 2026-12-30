@@ -1,0 +1,1 @@
+import{_T}from"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import{BQ,u3}from"./shared-12-tj5Z8lNP.js";var m9={fromQuery(e){return e.isPlaceholderData===!0?e.fetchStatus==="idle":e.status!=="pending"||e.fetchStatus==="idle"}};function si(e){BQ(_T(u3),"waits",!e)}export{m9,si};

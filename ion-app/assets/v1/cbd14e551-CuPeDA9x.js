@@ -1,0 +1,1 @@
+import{Dz,gl}from"./vendor-frame-D-57CNVp.js";import{G1,J2,J9,K2,XZ}from"./shared-frame-DZwuy5f1.js";function qz(e){let $=J9(4),{name:t,id:n,className:r}=e,i=Dz()==="rtl",a=i?"ltr":void 0,o=i&&"[&:where(:root[dir=rtl]_*)]:text-right",s=J2($,0,r,o)?K2($,0,r,o,XZ(r,o)):$[2],c=`/${t}`;return G1($,3,gl("span",{id:n,dir:a,className:s,children:c}))}export{qz};

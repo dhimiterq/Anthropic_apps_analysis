@@ -1,0 +1,1 @@
+import{LD,Lz,lx}from"./shared-0-Daxxal_x.js";function Mv(){return lx("1.37937.0")}function dd(e){if(!Mv())return;var t=(e instanceof Error?e.message:String(e)).replace(LD,"").trimEnd().replace(Lz,"").trimEnd();return Lz.exec(t)?.[1]}var zW=["sidebar"],m9=["sidebar"],zw=["inline",...m9];export{Mv,dd,m9,zW,zw};

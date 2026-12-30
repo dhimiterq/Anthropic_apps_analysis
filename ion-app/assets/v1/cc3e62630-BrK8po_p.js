@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import{Iv,wI,yb,zF}from"./shared-0-Daxxal_x.js";function SO(){return wI("coworkBrowserPopout")}function uY(e){return Iv.find(t=>t.for.at===e)?.handle??yb}function _c(e){return e.button===1?!0:e.button!==0||e.shiftKey||e.altKey?!1:zF()?e.metaKey&&!e.ctrlKey:e.ctrlKey&&!e.metaKey}export{SO,_c,uY};

@@ -1,0 +1,1 @@
+import{ig}from"./vendor-frame-D-57CNVp.js";function Q3(e){let t=ig(e);return e||t}var qv;function On(e){let t=qv;qv??=performance.now();try{return e()}finally{qv=t}}function $P(){return qv!==void 0&&performance.now()-qv>=8}export{$P,On,Q3};

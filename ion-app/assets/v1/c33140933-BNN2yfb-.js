@@ -1,0 +1,1 @@
+import{e3,nh}from"./shared-160-CCG7klEo.js";import{bt,xG}from"./shared-32-C1oeVz77.js";var x7=new Set;function JP(){return xG}function vo(e){return bt.subscribe(()=>{try{e()}catch{}})}var vb=nh(new Map);vo(()=>vb.clear()),e3.subscribe(({analytics:e})=>e||vb.clear());var _e=nh(new Map);export{JP,_e,vb,vo,x7};

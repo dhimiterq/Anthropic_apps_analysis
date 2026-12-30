@@ -1,0 +1,1 @@
+import{L0,UI}from"./shared-0-Daxxal_x.js";import{o2}from"./c0ff9653e-hlHO6Myw.js";var zq=1024;o2(new Uint8Array(zq)),L0.sha384=e=>e.length<=zq&&UI()?o2(e):void 0;

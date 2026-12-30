@@ -1,0 +1,1 @@
+var DS={consumer:"https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",commercial:"https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"};export{DS};

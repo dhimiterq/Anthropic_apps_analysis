@@ -1,0 +1,2391 @@
+{
+  "block": 1,
+  "groups": [
+    {
+      "fields": [
+        {
+          "description": "Four counts over five seconds in Claude’s main window. The listener counts key presses, mouse button presses, movements and wheel events. It records neither the characters typed nor the pointer coordinates.",
+          "id": "fc9abe1d",
+          "name": "Keyboard and mouse activity",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d176",
+            "5c7fe50c"
+          ],
+          "source": "Electron input-event counts from d176"
+        },
+        {
+          "description": "Three counters for mouse button presses during the same five seconds. A native function chooses a counter for each press. The wrapper doesn’t define what the three codes mean.",
+          "id": "5c7fe50c",
+          "name": "Mouse click counts by source",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d177",
+            "fc9abe1d"
+          ],
+          "source": "Electron d177 and umberFinchNow()"
+        },
+        {
+          "description": "The system’s idle time grouped into intervals. The cutoffs are one minute, ten minutes and one hour.",
+          "id": "65f85c4d",
+          "name": "Time since last input",
+          "os": "WM",
+          "output": "Category",
+          "source": "HIDIdleTime on macOS and GetLastInputInfo on Windows"
+        },
+        {
+          "description": "Whether the current session’s screen is locked.",
+          "id": "62f1c5de",
+          "name": "Screen lock",
+          "os": "WM",
+          "output": "Flag",
+          "source": "CGSSessionScreenIsLocked or WTSSessionInfoEx"
+        },
+        {
+          "description": "The code reads the local username and assigns a label such as admin, root, ubuntu, runner or other. This field returns the label. The separate user ID field uses a hash.",
+          "id": "70bad6a0",
+          "name": "Username",
+          "os": "WML",
+          "output": "Category",
+          "related": [
+            "de6219b6"
+          ],
+          "source": "USERNAME or USER environment variable"
+        },
+        {
+          "description": "Whether Claude is running with an elevated Windows token or as root.",
+          "id": "e895e027",
+          "name": "Administrator privileges",
+          "os": "WML",
+          "output": "Flag",
+          "source": "getuid, TokenElevation or the process UID"
+        },
+        {
+          "description": "Group memberships indicating how the user signed in, including service, interactive, remote, local and cloud accounts.",
+          "id": "c0c40f2d",
+          "name": "Windows logon groups",
+          "os": "W",
+          "output": "Category",
+          "source": "CheckTokenMembership for nine well-known SIDs"
+        },
+        {
+          "description": "How many local or domain user profiles have entries on the machine.",
+          "id": "708b142c",
+          "name": "User profiles",
+          "os": "W",
+          "output": "Value",
+          "source": "Windows ProfileList registry keys"
+        },
+        {
+          "description": "Whether the system is set to sign a user in automatically.",
+          "id": "b7bce29e",
+          "name": "Automatic login",
+          "os": "WM",
+          "output": "Flag",
+          "source": "loginwindow.plist or Winlogon AutoAdminLogon"
+        },
+        {
+          "description": "Whether the current login is remote.",
+          "id": "7ea8b77a",
+          "name": "Remote desktop session",
+          "os": "WML",
+          "output": "Flag",
+          "source": "macOS console status, Windows SM_REMOTESESSION or Linux systemd session data"
+        },
+        {
+          "description": "Whether someone is controlling or shadowing the session remotely.",
+          "id": "344b78d4",
+          "name": "Remote control",
+          "os": "W",
+          "output": "Flag",
+          "source": "SM_REMOTECONTROL"
+        },
+        {
+          "description": "Whether the session uses the local console, Citrix ICA, RDP or another protocol.",
+          "id": "0e5e2770",
+          "name": "Session protocol",
+          "os": "W",
+          "output": "Category",
+          "source": "WTSClientProtocolType"
+        },
+        {
+          "description": "Which remote access services are enabled, including screen sharing and SSH. This check can return a result even when nobody is connected.",
+          "id": "ec32c31b",
+          "name": "Remote access services",
+          "os": "WM",
+          "output": "Flag",
+          "source": "macOS disabled.plist or Windows Terminal Server and sshd settings"
+        },
+        {
+          "description": "Whether Claude has Accessibility, Screen Recording and Input Monitoring permissions. Checking permission doesn’t capture a screen or read an input stream.",
+          "id": "3c0563cc",
+          "name": "Screen and input permissions",
+          "os": "M",
+          "output": "Flag",
+          "source": "AXIsProcessTrusted, CGPreflightScreenCaptureAccess and IOHIDCheckAccess"
+        },
+        {
+          "description": "The session type, such as X11, Wayland or a text terminal.",
+          "id": "5eedfc72",
+          "name": "Display server",
+          "os": "L",
+          "output": "Category",
+          "source": "XDG_SESSION_TYPE"
+        },
+        {
+          "description": "The desktop in use, including GNOME, KDE, Xfce, Cinnamon, MATE, LXQt, Sway and Hyprland.",
+          "id": "7549f011",
+          "name": "Desktop environment",
+          "os": "L",
+          "output": "Category",
+          "source": "XDG_CURRENT_DESKTOP"
+        },
+        {
+          "description": "The language and region setting for the user interface.",
+          "id": "baa0854c",
+          "name": "Interface locale",
+          "os": "WML",
+          "output": "Value",
+          "source": "AppleLocale, GetUserDefaultLocaleName or LC_MESSAGES"
+        },
+        {
+          "description": "The country code from the locale. On macOS a region override can cause the field to be omitted.",
+          "id": "9bcfb38e",
+          "name": "Country setting",
+          "os": "WML",
+          "output": "Value",
+          "source": "AppleLocale, GetLocaleInfoEx or LC_TIME"
+        },
+        {
+          "description": "Up to four languages in the user’s preferred order.",
+          "id": "0b9559ed",
+          "name": "Preferred languages",
+          "os": "WM",
+          "output": "Value",
+          "source": "AppleLanguages or the Windows user language list"
+        },
+        {
+          "description": "The IANA name for the system time zone, with aliases resolved.",
+          "id": "54c9f9a2",
+          "name": "Time zone",
+          "os": "WML",
+          "output": "Value",
+          "source": "/etc/localtime or ICU’s default time zone"
+        },
+        {
+          "description": "Whether Windows can change the time zone automatically.",
+          "id": "84f7f00b",
+          "name": "Automatic time zone",
+          "os": "W",
+          "output": "Flag",
+          "source": "Windows tzautoupdate service"
+        },
+        {
+          "description": "The language identifier for the original Windows installation.",
+          "id": "5964e910",
+          "name": "Installation language",
+          "os": "W",
+          "output": "Value",
+          "source": "InstallLanguage in the Nls registry settings"
+        }
+      ],
+      "slug": "activity",
+      "title": "Session \u0026 input"
+    },
+    {
+      "fields": [
+        {
+          "description": "The program compares running process names with a list of signatures. It returns matching labels. A match for a debugging tool alone says nothing about which program someone was debugging.",
+          "id": "fa8592e5",
+          "name": "Running programs",
+          "os": "WML",
+          "output": "Category",
+          "related": [
+            "05b20732",
+            "fdcac51e",
+            "fbf37e73"
+          ],
+          "source": "Native process list and the tools table"
+        },
+        {
+          "description": "The code checks the machine’s own listening sockets against 27 port numbers. It returns labels for matches. A port number can’t establish which program opened it.",
+          "id": "fdcac51e",
+          "name": "Listening TCP ports",
+          "os": "WL",
+          "output": "Category",
+          "related": [
+            "fa8592e5"
+          ],
+          "source": "Windows GetExtendedTcpTable (IPv4) or Linux /proc/net/tcp and /proc/net/tcp6"
+        },
+        {
+          "description": "It looks for local overrides for Claude and Anthropic, CAPTCHA services, telemetry providers and Stripe. It groups matches under ours, captcha, telemetry and payments. An entry alone doesn’t establish why someone put it there.",
+          "id": "8fa6928a",
+          "name": "Hosts file entries",
+          "os": "WML",
+          "output": "Category",
+          "source": "System hosts file. Domains include claude.ai, claude.com, anthropic.com, hcaptcha.com, challenges.cloudflare.com, sentry.io, Datadog, Statsig and stripe.com"
+        },
+        {
+          "description": "Whether a debugger is tracing Claude’s process. This check is separate from looking for a debugger anywhere in the process list.",
+          "id": "05b20732",
+          "name": "Debugger attached to Claude",
+          "os": "WML",
+          "output": "Flag",
+          "related": [
+            "fa8592e5",
+            "0bdefda7"
+          ],
+          "source": "P_TRACED, CheckRemoteDebuggerPresent or TracerPid"
+        },
+        {
+          "description": "Whether Windows kernel debugging is enabled.",
+          "id": "2adc2418",
+          "name": "Kernel debugger",
+          "os": "W",
+          "output": "Flag",
+          "source": "SystemKernelDebuggerInformation"
+        },
+        {
+          "description": "Whether Claude permits Developer Tools, whether any of its windows have them open and whether the Node.js inspector is active.",
+          "id": "0bdefda7",
+          "name": "Developer tools",
+          "os": "WML",
+          "output": "Flag",
+          "related": [
+            "d25",
+            "05b20732"
+          ],
+          "source": "Electron and Node.js flags from d25"
+        },
+        {
+          "description": "Names of libraries loaded into Claude can produce labels for Frida, Sandboxie, ProxyChains, Proxifier, faketime and hooking libraries such as MinHook, EasyHook and Detours.",
+          "id": "d0c98dcf",
+          "name": "Loaded libraries",
+          "os": "WML",
+          "output": "Category",
+          "source": "Process modules, shared libraries or macOS dyld images"
+        },
+        {
+          "description": "Launch daemon names can point to software for managing hosted Macs or running virtual machines. The field returns matching labels.",
+          "id": "fbf37e73",
+          "name": "Mac background services",
+          "os": "M",
+          "output": "Category",
+          "related": [
+            "fa8592e5"
+          ],
+          "source": "/Library/LaunchDaemons and the agents table"
+        },
+        {
+          "description": "What launched Claude, classified as a shell, launcher, terminal, script, service, none or other.",
+          "id": "22972ea1",
+          "name": "Parent process",
+          "os": "WML",
+          "output": "Category",
+          "source": "Parent process metadata"
+        },
+        {
+          "description": "Categories of command line options relating to sandboxing, graphics, proxies, password storage, the data directory and browser automation.",
+          "id": "e9a9114d",
+          "name": "Launch options",
+          "os": "WML",
+          "output": "Category",
+          "source": "Claude’s process arguments"
+        },
+        {
+          "description": "Labels for signs of SSH, continuous integration, proxy or certificate settings, preloaded libraries, Node options, a custom Claude data directory, containers and WSL.",
+          "id": "0ffc4a72",
+          "name": "Environment variables",
+          "os": "WML",
+          "output": "Category",
+          "source": "Selected environment variable names and the wrapper’s user directory flag"
+        }
+      ],
+      "slug": "tools",
+      "title": "Processes \u0026 tools"
+    },
+    {
+      "fields": [
+        {
+          "description": "A hash of the operating system’s machine identifier. Two reports using the same identifier and field prefix can carry the same value.",
+          "id": "703e0296",
+          "name": "Machine ID",
+          "os": "WML",
+          "output": "Hash",
+          "related": [
+            "e498bca9"
+          ],
+          "source": "IOPlatformUUID, Windows MachineGuid or /etc/machine-id"
+        },
+        {
+          "description": "A hash of the local account’s UUID or Windows security identifier (SID). This can distinguish accounts with the same display name.",
+          "id": "de6219b6",
+          "name": "User account ID",
+          "os": "WM",
+          "output": "Hash",
+          "related": [
+            "70bad6a0"
+          ],
+          "source": "mbr_uid_to_uuid or the Windows user SID"
+        },
+        {
+          "description": "A hash of a random 16-byte value that Claude can store locally and reuse on later runs. The wrapper saves a new token only after a successful response with an encrypted report.",
+          "id": "5237b699",
+          "name": "Saved device token",
+          "os": "WML",
+          "output": "Hash",
+          "related": [
+            "d129"
+          ],
+          "source": "Electron safeStorage, umber-finch-3 and the token supplied with d129"
+        },
+        {
+          "description": "Whether storage is unavailable, the token is new, the previous token opened, or it failed to open.",
+          "id": "1e336a91",
+          "name": "Saved token status",
+          "os": "WML",
+          "output": "Category",
+          "related": [
+            "d129"
+          ],
+          "source": "Token state from d129"
+        },
+        {
+          "description": "The storage backend Electron reports, or a label indicating OS storage or no storage.",
+          "id": "85c2b3a4",
+          "name": "Key storage service",
+          "os": "WML",
+          "output": "Category",
+          "related": [
+            "d31"
+          ],
+          "source": "Electron safeStorage via d31"
+        },
+        {
+          "description": "A hash that distinguishes one boot from another. Windows combines the machine ID with the boot time.",
+          "id": "e498bca9",
+          "name": "Boot session ID",
+          "os": "WML",
+          "output": "Hash",
+          "related": [
+            "703e0296"
+          ],
+          "source": "kern.bootsessionuuid, MachineGuid and boot time, or Linux boot_id"
+        },
+        {
+          "description": "A hash of the system serial number.",
+          "id": "e1367d21",
+          "name": "Computer serial number",
+          "os": "WM",
+          "output": "Hash",
+          "related": [
+            "71c9a5ba"
+          ],
+          "source": "IOPlatformSerialNumber or SMBIOS system serial"
+        },
+        {
+          "description": "A hash of the computer’s firmware UUID.",
+          "id": "f9fca09c",
+          "name": "Hardware UUID",
+          "os": "W",
+          "output": "Hash",
+          "source": "SMBIOS Type 1"
+        },
+        {
+          "description": "A hash of the serial number on the logic board or motherboard.",
+          "id": "71c9a5ba",
+          "name": "Motherboard serial number",
+          "os": "WM",
+          "output": "Hash",
+          "related": [
+            "e1367d21"
+          ],
+          "source": "mlb-serial-number or SMBIOS Type 2"
+        },
+        {
+          "description": "A hash of the unique chip ID (ECID) on Apple silicon.",
+          "id": "01db86ab",
+          "name": "Apple chip identifier",
+          "os": "M",
+          "output": "Hash",
+          "related": [
+            "a329dc94"
+          ],
+          "source": "IODeviceTree unique-chip-id"
+        },
+        {
+          "description": "A hash of the physical drive’s serial number. Windows includes the drive model in the input.",
+          "id": "2c4ff32f",
+          "name": "Boot disk serial number",
+          "os": "WM",
+          "output": "Hash",
+          "related": [
+            "0ac409d4"
+          ],
+          "source": "IOKit or the Windows storage device descriptor"
+        },
+        {
+          "description": "A hash of the volume identifier. The Windows calculation also uses the machine ID.",
+          "id": "ac03ec89",
+          "name": "Volume ID",
+          "os": "WM",
+          "output": "Hash",
+          "source": "macOS data volume UUID or Windows volume serial"
+        },
+        {
+          "description": "A hash of the battery serial number. Windows also uses the battery name.",
+          "id": "a5bf6a7c",
+          "name": "Battery serial number",
+          "os": "WML",
+          "output": "Hash",
+          "related": [
+            "f81067fd"
+          ],
+          "source": "AppleSmartBattery, Windows battery driver or Linux power_supply serial_number"
+        },
+        {
+          "description": "A hash of the UUID assigned to an NVIDIA graphics processor.",
+          "id": "54a1133e",
+          "name": "NVIDIA GPU identifier",
+          "os": "L",
+          "output": "Hash",
+          "source": "GPU-UUID in /proc/driver/nvidia/gpus"
+        },
+        {
+          "description": "A hash of the public part of the Trusted Platform Module’s endorsement key.",
+          "id": "9717e2b2",
+          "name": "TPM endorsement key",
+          "os": "W",
+          "output": "Hash",
+          "source": "PCP_EKPUB"
+        },
+        {
+          "description": "A hash of the public part of the Trusted Platform Module’s storage root key.",
+          "id": "d4d39952",
+          "name": "TPM storage root key",
+          "os": "W",
+          "output": "Hash",
+          "source": "PCP_SRKPUB"
+        },
+        {
+          "description": "A hash of the device identifier that Windows provides to the application publisher.",
+          "id": "28ffb772",
+          "name": "Publisher system ID",
+          "os": "W",
+          "output": "Hash",
+          "related": [
+            "e18e6625"
+          ],
+          "source": "Windows.System.Profile.SystemIdentification"
+        },
+        {
+          "description": "Whether Windows derived the publisher system ID from the TPM, UEFI, the registry or another source.",
+          "id": "e18e6625",
+          "name": "Publisher ID source",
+          "os": "W",
+          "output": "Category",
+          "related": [
+            "28ffb772"
+          ],
+          "source": "Windows.System.Profile.SystemIdentification"
+        },
+        {
+          "description": "A hash of the machine ID in Microsoft’s Software Quality Metrics settings.",
+          "id": "054a4e62",
+          "name": "Windows SQM machine ID",
+          "os": "W",
+          "output": "Hash",
+          "source": "Microsoft SQMClient MachineId"
+        },
+        {
+          "description": "A hash of the GUID of a Windows hardware profile.",
+          "id": "fa65fe59",
+          "name": "Hardware profile ID",
+          "os": "W",
+          "output": "Hash",
+          "source": "Hardware Profiles HwProfileGuid"
+        },
+        {
+          "description": "A hash of the Microsoft Entra ID (Azure AD) tenant identifier.",
+          "id": "31833f7b",
+          "name": "Organization ID",
+          "os": "W",
+          "output": "Hash",
+          "source": "CloudDomainJoin TenantInfo"
+        },
+        {
+          "description": "The number of entries in the system font registry.",
+          "id": "3d98f06c",
+          "name": "Installed fonts",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "300d5d89"
+          ],
+          "source": "Windows Fonts registry"
+        },
+        {
+          "description": "A hash of the sorted list of installed fonts. Changing the list can change the fingerprint even if the number of fonts stays the same.",
+          "id": "300d5d89",
+          "name": "Font list fingerprint",
+          "os": "W",
+          "output": "Hash",
+          "related": [
+            "3d98f06c"
+          ],
+          "source": "Windows Fonts registry"
+        },
+        {
+          "description": "The age of the user’s home directory in hours.",
+          "id": "2c12cf90",
+          "name": "Home directory age",
+          "os": "WML",
+          "output": "Value",
+          "source": "Filesystem metadata for the home directory"
+        }
+      ],
+      "slug": "identity",
+      "title": "Device \u0026 user IDs"
+    },
+    {
+      "fields": [
+        {
+          "description": "A hash of the default gateway’s MAC address, with some virtual addresses filtered out. Computers on the same local network can produce the same result.",
+          "id": "85f41fd3",
+          "name": "Router ID",
+          "os": "WL",
+          "output": "Hash",
+          "related": [
+            "6bb10416"
+          ],
+          "source": "Windows routing and neighbor tables or Linux route and ARP tables"
+        },
+        {
+          "description": "Hashes of up to four hardware MAC addresses, excluding locally administered addresses.",
+          "id": "6bb10416",
+          "name": "Network adapter IDs",
+          "os": "WML",
+          "output": "Hash",
+          "related": [
+            "85f41fd3"
+          ],
+          "source": "Network interfaces"
+        },
+        {
+          "description": "Whether a non-Wi-Fi adapter’s current MAC address differs from its permanent address. The difference alone doesn’t establish intent.",
+          "id": "99b70ae5",
+          "name": "Changed MAC address",
+          "os": "W",
+          "output": "Flag",
+          "source": "GetIfTable2"
+        },
+        {
+          "description": "Categories for address prefixes associated with virtual machines, cloud services and locally assigned addresses.",
+          "id": "b82b010d",
+          "name": "MAC address prefixes",
+          "os": "WML",
+          "output": "Category",
+          "source": "Physical interface MAC addresses"
+        },
+        {
+          "description": "Categories for configured DNS servers, including cloud providers, Google, Cloudflare, Tailscale, local resolvers, private networks and virtual machines.",
+          "id": "b0b3de8d",
+          "name": "DNS resolvers",
+          "os": "WML",
+          "output": "Category",
+          "source": "/etc/resolv.conf or Windows GetNetworkParams"
+        },
+        {
+          "description": "Whether Claude connects directly or uses a proxy identified by a hostname, loopback, private address or public address.",
+          "id": "cc47b9ac",
+          "name": "Proxy for Anthropic’s API",
+          "os": "WML",
+          "output": "Category",
+          "source": "Electron resolveProxy for the API URL"
+        },
+        {
+          "description": "A category for the hostname, such as a default laptop name, a cloud provider, a container or localhost.",
+          "id": "e1187106",
+          "name": "Computer name",
+          "os": "WML",
+          "output": "Category",
+          "source": "kern.hostname, GetNetworkParams or Linux kernel hostname"
+        },
+        {
+          "description": "Types of active interfaces, including VPN tunnels, bridges, Wi-Fi, cellular and Ethernet.",
+          "id": "5e833d80",
+          "name": "Network connections",
+          "os": "WML",
+          "output": "Category",
+          "source": "Active network interfaces excluding loopback"
+        },
+        {
+          "description": "Address classes for active interfaces, including private ranges, carrier-grade NAT, link-local and public addresses.",
+          "id": "5d54908e",
+          "name": "IP address ranges",
+          "os": "WML",
+          "output": "Category",
+          "source": "Interface IP addresses"
+        },
+        {
+          "description": "A count of active network adapters excluding loopback.",
+          "id": "9b13ec55",
+          "name": "Active adapters",
+          "os": "W",
+          "output": "Value",
+          "source": "GetIfTable2"
+        },
+        {
+          "description": "Whether Windows uses a domain, a recognized cloud provider, Windows, NIST, a time server pool or another time source.",
+          "id": "b2b07fcd",
+          "name": "Clock synchronization",
+          "os": "W",
+          "output": "Category",
+          "source": "Windows W32Time settings for NTP"
+        }
+      ],
+      "slug": "network",
+      "title": "Network"
+    },
+    {
+      "fields": [
+        {
+          "description": "The status code that Windows returns when asked whether the local installation is genuine.",
+          "id": "f6c061a4",
+          "name": "Windows activation",
+          "os": "W",
+          "output": "Category",
+          "related": [
+            "e037bc28",
+            "b2b7db89"
+          ],
+          "source": "SLIsGenuineLocal"
+        },
+        {
+          "description": "The number of Windows activation resets, also called rearms.",
+          "id": "e037bc28",
+          "name": "Activation resets",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "f6c061a4"
+          ],
+          "source": "SLGetWindowsInformationDWORD for Security-SPP-ActivationResetCount"
+        },
+        {
+          "description": "The licensing channel for the Windows installation, such as retail, OEM or volume licensing.",
+          "id": "aeeb59e7",
+          "name": "License channel",
+          "os": "W",
+          "output": "Category",
+          "source": "DigitalProductId4"
+        },
+        {
+          "description": "Whether the Windows product ID contains the OEM marker.",
+          "id": "e37e64ab",
+          "name": "OEM product ID",
+          "os": "W",
+          "output": "Flag",
+          "source": "Windows ProductId"
+        },
+        {
+          "description": "The apparent provider of the Windows Key Management Service (KMS) server. Labels include AWS, Azure, Google Cloud, Alibaba and Tencent.",
+          "id": "a3a62e3e",
+          "name": "Activation server",
+          "os": "W",
+          "output": "Category",
+          "source": "KeyManagementServiceName"
+        },
+        {
+          "description": "Two health codes, one for antivirus protection and one for the firewall.",
+          "id": "06376ba9",
+          "name": "Antivirus and firewall",
+          "os": "W",
+          "output": "Category",
+          "source": "Windows Security Center, WscGetSecurityProviderHealth"
+        },
+        {
+          "description": "Flags for whether Defender is running, passive, disabled or absent, and the state of monitoring and tamper protection.",
+          "id": "1d7b5c00",
+          "name": "Microsoft Defender",
+          "os": "W",
+          "output": "Flag",
+          "source": "Windows Defender registry settings"
+        },
+        {
+          "description": "How many hours have elapsed since the last Defender signature update.",
+          "id": "a5e0a44f",
+          "name": "Antivirus definitions",
+          "os": "W",
+          "output": "Value",
+          "source": "SignaturesLastUpdated"
+        },
+        {
+          "description": "Whether UEFI Secure Boot is enabled.",
+          "id": "17e684f0",
+          "name": "Secure Boot",
+          "os": "WL",
+          "output": "Flag",
+          "source": "UEFISecureBootEnabled on Windows or the Linux EFI SecureBoot variable"
+        },
+        {
+          "description": "Boot policy and hardware security flags for Apple silicon and its Secure Enclave.",
+          "id": "94c9b68e",
+          "name": "Apple boot security",
+          "os": "M",
+          "output": "Flag",
+          "source": "IODeviceTree boot and production status properties"
+        },
+        {
+          "description": "The active System Integrity Protection (SIP) configuration as a set of bits.",
+          "id": "63d7a360",
+          "name": "System Integrity Protection",
+          "os": "M",
+          "output": "Flag",
+          "source": "csr_get_active_config"
+        },
+        {
+          "description": "Whether macOS Gatekeeper is enabled.",
+          "id": "76fcdd76",
+          "name": "Gatekeeper",
+          "os": "M",
+          "output": "Flag",
+          "source": "SecAssessmentControl"
+        },
+        {
+          "description": "Whether Claude’s app bundle carries the macOS quarantine attribute.",
+          "id": "2b047ce9",
+          "name": "App quarantine",
+          "os": "M",
+          "output": "Flag",
+          "source": "com.apple.quarantine"
+        },
+        {
+          "description": "The running app’s macOS code signing flags.",
+          "id": "db62b1bb",
+          "name": "Code signing",
+          "os": "M",
+          "output": "Flag",
+          "source": "csops, CS_OPS_STATUS"
+        },
+        {
+          "description": "The Apple Developer Team ID on the running binary, if present.",
+          "id": "a776b75d",
+          "name": "Apple developer team",
+          "os": "M",
+          "output": "Value",
+          "source": "csops, CS_OPS_TEAMID"
+        },
+        {
+          "description": "Whether this Mac supports Apple’s DeviceCheck service.",
+          "id": "4dfb6ab7",
+          "name": "Apple DeviceCheck",
+          "os": "M",
+          "output": "Flag",
+          "source": "DCDevice.isSupported"
+        },
+        {
+          "description": "Whether macOS biometric authentication or Windows Hello is available. The field contains no biometric samples.",
+          "id": "2d647c9f",
+          "name": "Biometric login availability",
+          "os": "WM",
+          "output": "Flag",
+          "source": "LAContext or UserConsentVerifier"
+        },
+        {
+          "description": "Whether the owner enabled Find My Mac.",
+          "id": "ffe9b2cd",
+          "name": "Find My Mac",
+          "os": "M",
+          "output": "Flag",
+          "source": "FMMEnabled in com.apple.FindMyMac.plist"
+        },
+        {
+          "description": "Whether macOS has any custom kernel boot arguments.",
+          "id": "a449553d",
+          "name": "Custom boot arguments",
+          "os": "M",
+          "output": "Flag",
+          "source": "kern.bootargs"
+        },
+        {
+          "description": "The Linux kernel lockdown mode, such as integrity or confidentiality.",
+          "id": "3300b14a",
+          "name": "Kernel lockdown",
+          "os": "L",
+          "output": "Category",
+          "source": "/sys/kernel/security/lockdown"
+        },
+        {
+          "description": "The Linux kernel’s taint bitmask.",
+          "id": "7491f9e8",
+          "name": "Kernel taint flags",
+          "os": "L",
+          "output": "Flag",
+          "source": "/proc/sys/kernel/tainted"
+        },
+        {
+          "description": "Code integrity settings including test signing and hypervisor or user mode enforcement.",
+          "id": "1143c762",
+          "name": "Windows code integrity",
+          "os": "W",
+          "output": "Flag",
+          "source": "SystemCodeIntegrityInformation"
+        },
+        {
+          "description": "Whether the Secure Kernel used by virtualization-based security (VBS) is running.",
+          "id": "20e1e207",
+          "name": "Secure Kernel",
+          "os": "W",
+          "output": "Flag",
+          "source": "SystemIsolatedUserModeInformation"
+        },
+        {
+          "description": "The Windows policy state for Smart App Control.",
+          "id": "4cb07c43",
+          "name": "Smart App Control",
+          "os": "W",
+          "output": "Category",
+          "source": "VerifiedAndReputablePolicyState"
+        },
+        {
+          "description": "Whether Windows permits development without a developer license.",
+          "id": "99a80c5c",
+          "name": "Developer Mode",
+          "os": "W",
+          "output": "Flag",
+          "source": "AppModelUnlock settings"
+        },
+        {
+          "description": "Flags for settings including debug mode, test signing, integrity checks, Safe Mode, the hypervisor and the serial console.",
+          "id": "9ed07b09",
+          "name": "Windows boot options",
+          "os": "W",
+          "output": "Flag",
+          "source": "SystemStartOptions"
+        },
+        {
+          "description": "A count of custom trusted root certificates. An organization can install these on a managed machine.",
+          "id": "7b00de5c",
+          "name": "Trusted certificates",
+          "os": "WM",
+          "output": "Value",
+          "source": "macOS user and administrator trust settings or the Windows certificate query"
+        },
+        {
+          "description": "The Trusted Platform Module’s major version, with a value for absence.",
+          "id": "fd20a411",
+          "name": "TPM version",
+          "os": "WL",
+          "output": "Value",
+          "source": "Tbsi_GetDeviceInfo or Linux tpm_version_major"
+        },
+        {
+          "description": "The vendor identifier of the Trusted Platform Module.",
+          "id": "52898117",
+          "name": "TPM manufacturer",
+          "os": "W",
+          "output": "Value",
+          "source": "PCP_PLATFORM_TYPE vendor information"
+        },
+        {
+          "description": "The firmware version of the Trusted Platform Module.",
+          "id": "c03bc5fb",
+          "name": "TPM firmware",
+          "os": "W",
+          "output": "Value",
+          "source": "PCP_PLATFORM_TYPE firmware information"
+        },
+        {
+          "description": "Whether the computer belongs to an Active Directory domain.",
+          "id": "ec9a049b",
+          "name": "Active Directory membership",
+          "os": "W",
+          "output": "Flag",
+          "source": "NetGetJoinInformation"
+        },
+        {
+          "description": "The type of Entra ID (Azure AD) registration, including device and workplace joins.",
+          "id": "589cae71",
+          "name": "Microsoft Entra membership",
+          "os": "W",
+          "output": "Category",
+          "source": "NetGetAadJoinInformation"
+        },
+        {
+          "description": "Whether Windows reports enrollment in mobile device management (MDM).",
+          "id": "0171a521",
+          "name": "Device management",
+          "os": "W",
+          "output": "Flag",
+          "source": "IsDeviceRegisteredWithManagement"
+        },
+        {
+          "description": "Indicators of Apple device enrollment, management profiles and Active Directory membership.",
+          "id": "60759462",
+          "name": "Mac enrollment",
+          "os": "M",
+          "output": "Flag",
+          "source": "macOS cloud configuration records and Open Directory"
+        },
+        {
+          "description": "The number of 12-byte records in a native response. We couldn’t establish what those records represent.",
+          "id": "0f8c09dc",
+          "name": "Native record count",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "2a73b002"
+          ],
+          "source": "Windows native query “i”"
+        },
+        {
+          "description": "The age in hours of the first flagged record in the same response. Its purpose is unclear.",
+          "id": "2a73b002",
+          "name": "Native record age",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "0f8c09dc"
+          ],
+          "source": "Windows native query “i” and a FILETIME timestamp"
+        }
+      ],
+      "slug": "security",
+      "title": "Security \u0026 licensing"
+    },
+    {
+      "fields": [
+        {
+          "description": "Whether the system shows signs of FileVault, BitLocker or LUKS encryption. The Linux check looks for an encrypted device mapping.",
+          "id": "d1da266b",
+          "name": "Disk encryption",
+          "os": "WML",
+          "output": "Flag",
+          "source": "NSURLVolumeIsEncryptedKey, BitLocker BootStatus or Linux device mapper UUIDs"
+        },
+        {
+          "description": "The product name or model of the system disk.",
+          "id": "0ac409d4",
+          "name": "Boot drive model",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "2c4ff32f"
+          ],
+          "source": "IOKit, Windows storage device descriptor or Linux sysfs"
+        },
+        {
+          "description": "The storage bus or connection type, such as NVMe, SATA, USB, SCSI or a virtual disk interface.",
+          "id": "d41c150b",
+          "name": "Drive connection",
+          "os": "WML",
+          "output": "Category",
+          "source": "IOKit, Windows BusType or the Linux device path"
+        },
+        {
+          "description": "The total capacity in gigabytes of the filesystem that contains the home directory.",
+          "id": "8e391068",
+          "name": "Home filesystem size",
+          "os": "WML",
+          "output": "Value",
+          "source": "Filesystem capacity query"
+        },
+        {
+          "description": "Up to four PCI vendor and device ID pairs for graphics processors.",
+          "id": "f8bec57a",
+          "name": "Graphics processors",
+          "os": "WML",
+          "output": "Value",
+          "source": "IOKit, EnumDisplayDevicesW or Linux PCI devices"
+        },
+        {
+          "description": "The primary graphics driver version on Windows or the NVIDIA driver version on Linux.",
+          "id": "7011024a",
+          "name": "Graphics driver",
+          "os": "WL",
+          "output": "Value",
+          "source": "Windows Video registry settings or /sys/module/nvidia/version"
+        },
+        {
+          "description": "Size, refresh rate, scale capped at 200% and internal or external status for up to eight screens.",
+          "id": "47bb2f76",
+          "name": "Display configuration",
+          "os": "WM",
+          "output": "Value",
+          "source": "Native display records"
+        },
+        {
+          "description": "Manufacturer and product codes of connected displays.",
+          "id": "275f79c4",
+          "name": "Monitor models",
+          "os": "WML",
+          "output": "Value",
+          "source": "macOS display records or monitor EDID data"
+        },
+        {
+          "description": "The types of video outputs, such as internal, HDMI, DisplayPort or virtual.",
+          "id": "b1f9b890",
+          "name": "Display connections",
+          "os": "WL",
+          "output": "Category",
+          "source": "Windows display configuration or Linux DRM connectors"
+        },
+        {
+          "description": "Whether any screen has a particular flag in its native record. We couldn’t confirm what the flag denotes.",
+          "id": "219d71ca",
+          "name": "Mac display flag",
+          "os": "M",
+          "output": "Flag",
+          "source": "macOS display records"
+        },
+        {
+          "description": "A hash of an external monitor’s serial number.",
+          "id": "aff095de",
+          "name": "Monitor serial number",
+          "os": "L",
+          "output": "Hash",
+          "source": "Linux DRM connector EDID"
+        },
+        {
+          "description": "The week and year codes for up to four monitors.",
+          "id": "87abcbca",
+          "name": "Monitor manufacture dates",
+          "os": "L",
+          "output": "Value",
+          "source": "Linux DRM connector EDID"
+        },
+        {
+          "description": "Whether the computer has a system battery.",
+          "id": "da45651c",
+          "name": "Battery installed",
+          "os": "WML",
+          "output": "Flag",
+          "source": "AppleSmartBattery, GetPwrCapabilities or Linux power_supply"
+        },
+        {
+          "description": "Whether the computer is currently on battery power.",
+          "id": "9137d05d",
+          "name": "Running on battery",
+          "os": "WML",
+          "output": "Flag",
+          "source": "ExternalConnected, GetSystemPowerStatus or Linux battery status"
+        },
+        {
+          "description": "How many charge cycles the battery reports.",
+          "id": "f81067fd",
+          "name": "Battery charge cycles",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "a5bf6a7c"
+          ],
+          "source": "AppleSmartBattery, IOCTL_BATTERY_QUERY_INFORMATION or Linux cycle_count"
+        },
+        {
+          "description": "Two capacities, the battery’s original design capacity and what it can hold at full charge now.",
+          "id": "baaacdcb",
+          "name": "Battery wear",
+          "os": "WML",
+          "output": "Value",
+          "source": "AppleSmartBattery, Windows battery driver or Linux power_supply"
+        }
+      ],
+      "slug": "devices",
+      "title": "Drives, displays \u0026 power"
+    },
+    {
+      "fields": [
+        {
+          "description": "The program classifies the processor as x64 or arm64 based on whether it can read x86 CPU information.",
+          "id": "385a8c30",
+          "name": "Processor architecture",
+          "os": "WML",
+          "output": "Category",
+          "source": "CPUID"
+        },
+        {
+          "description": "Whether the application is running under translation such as Rosetta on Apple silicon. The Linux path returns false.",
+          "id": "31e20a92",
+          "name": "ARM translation",
+          "os": "WML",
+          "output": "Flag",
+          "source": "sysctl.proc_translated or IsWow64Process2 and CPUID"
+        },
+        {
+          "description": "The CPU brand and model string.",
+          "id": "4c296129",
+          "name": "Processor model",
+          "os": "WML",
+          "output": "Value",
+          "source": "CPUID, machdep.cpu.brand_string or ProcessorNameString"
+        },
+        {
+          "description": "A processor signature or CPU family number.",
+          "id": "65ae4620",
+          "name": "Processor family",
+          "os": "WML",
+          "output": "Value",
+          "source": "CPUID or hw.cpufamily"
+        },
+        {
+          "description": "The number of logical CPU threads available to the system.",
+          "id": "7de68095",
+          "name": "Logical processors",
+          "os": "WML",
+          "output": "Value",
+          "source": "hw.logicalcpu, GetActiveProcessorCount or Linux online CPUs"
+        },
+        {
+          "description": "Counts of processor cores by efficiency class, such as performance and efficiency cores.",
+          "id": "fc150904",
+          "name": "Physical cores",
+          "os": "WM",
+          "output": "Value",
+          "source": "hw.perflevel or GetLogicalProcessorInformationEx"
+        },
+        {
+          "description": "The revision of the CPU’s microcode.",
+          "id": "2b7b59d6",
+          "name": "Microcode version",
+          "os": "WL",
+          "output": "Value",
+          "source": "Windows processor registry or /proc/cpuinfo"
+        },
+        {
+          "description": "The timebase clock frequency in hertz.",
+          "id": "7025b667",
+          "name": "Mac clock frequency",
+          "os": "M",
+          "output": "Value",
+          "source": "hw.tbfrequency"
+        },
+        {
+          "description": "The chip ID for the system on a chip. A separate field hashes the unique ECID.",
+          "id": "a329dc94",
+          "name": "Apple chip model",
+          "os": "M",
+          "output": "Value",
+          "related": [
+            "01db86ab"
+          ],
+          "source": "IODeviceTree chip-id"
+        },
+        {
+          "description": "Total RAM visible to the operating system in MiB.",
+          "id": "07216db7",
+          "name": "Available system memory",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "52a900a7"
+          ],
+          "source": "hw.memsize, GlobalMemoryStatusEx or Linux MemTotal"
+        },
+        {
+          "description": "Physically installed RAM in MiB. This may differ from the memory visible to the OS.",
+          "id": "52a900a7",
+          "name": "Installed memory",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "07216db7"
+          ],
+          "source": "GetPhysicallyInstalledSystemMemory"
+        },
+        {
+          "description": "The product or model name the machine reports.",
+          "id": "567aff19",
+          "name": "Computer model",
+          "os": "WML",
+          "output": "Value",
+          "source": "hw.model, SMBIOS Type 1 or Linux DMI product_name"
+        },
+        {
+          "description": "The name of the system vendor.",
+          "id": "1fdf89e7",
+          "name": "Computer manufacturer",
+          "os": "WL",
+          "output": "Value",
+          "source": "SMBIOS Type 1 or Linux DMI sys_vendor"
+        },
+        {
+          "description": "The model identifier for the motherboard or logic board.",
+          "id": "90eaa483",
+          "name": "Motherboard model",
+          "os": "WML",
+          "output": "Value",
+          "source": "IOPlatformExpertDevice, SMBIOS Type 2 or Linux DMI board_name"
+        },
+        {
+          "description": "Who supplied the BIOS or UEFI firmware.",
+          "id": "4c7189cd",
+          "name": "BIOS vendor",
+          "os": "WL",
+          "output": "Value",
+          "source": "SMBIOS Type 0 or Linux DMI bios_vendor"
+        },
+        {
+          "description": "The system firmware or BIOS version string.",
+          "id": "ed1a7db2",
+          "name": "Firmware version",
+          "os": "WML",
+          "output": "Value",
+          "source": "IODeviceTree, SMBIOS Type 0 or Linux DMI bios_version"
+        },
+        {
+          "description": "The release date of the BIOS.",
+          "id": "14a842bb",
+          "name": "BIOS release date",
+          "os": "WL",
+          "output": "Value",
+          "source": "SMBIOS Type 0 or Linux DMI bios_date"
+        },
+        {
+          "description": "The chassis type code for the computer’s enclosure.",
+          "id": "cd4181e3",
+          "name": "Chassis type",
+          "os": "WL",
+          "output": "Category",
+          "source": "SMBIOS Type 3 or Linux DMI chassis_type"
+        },
+        {
+          "description": "The Windows classification of the machine as a desktop, mobile device, server or another role.",
+          "id": "560e9e1c",
+          "name": "Platform role",
+          "os": "W",
+          "output": "Category",
+          "source": "PowerDeterminePlatformRoleEx"
+        },
+        {
+          "description": "Flags for a lid, sleep, hibernation, modern standby, thermal controls and a power button.",
+          "id": "632aa6de",
+          "name": "Power capabilities",
+          "os": "W",
+          "output": "Flag",
+          "source": "GetPwrCapabilities"
+        },
+        {
+          "description": "Whether the machine booted using UEFI.",
+          "id": "68a9fb7f",
+          "name": "UEFI boot",
+          "os": "WL",
+          "output": "Flag",
+          "source": "GetFirmwareType or Linux EFI directory"
+        },
+        {
+          "description": "A sorted list of the four-character signatures of ACPI firmware tables.",
+          "id": "f74b125b",
+          "name": "Firmware tables",
+          "os": "WL",
+          "output": "Value",
+          "source": "EnumSystemFirmwareTables or Linux ACPI tables"
+        },
+        {
+          "description": "The OEM identifier and table identifier from the ACPI fixed description table.",
+          "id": "beab5e80",
+          "name": "Firmware maker and table IDs",
+          "os": "W",
+          "output": "Value",
+          "source": "ACPI FADT"
+        },
+        {
+          "description": "Whether the firmware contains a table for an embedded Windows product key. The field only indicates the table’s presence.",
+          "id": "b2b7db89",
+          "name": "Windows key in firmware",
+          "os": "W",
+          "output": "Flag",
+          "related": [
+            "f6c061a4"
+          ],
+          "source": "ACPI MSDM table"
+        },
+        {
+          "description": "The sales region code stored in the Mac’s hardware.",
+          "id": "7d30fa20",
+          "name": "Apple sales region",
+          "os": "M",
+          "output": "Value",
+          "source": "IOPlatformExpertDevice region-info"
+        },
+        {
+          "description": "Hardware decoding support for H.264, HEVC, AV1 and ProRes.",
+          "id": "5edf4fd3",
+          "name": "Video decoding",
+          "os": "M",
+          "output": "Flag",
+          "source": "VTIsHardwareDecodeSupported"
+        },
+        {
+          "description": "The number of audio output devices that Windows reports.",
+          "id": "08b4de53",
+          "name": "Audio outputs",
+          "os": "W",
+          "output": "Value",
+          "source": "waveOutGetNumDevs"
+        },
+        {
+          "description": "Whether a Bluetooth controller is present.",
+          "id": "8bf3ef1c",
+          "name": "Bluetooth",
+          "os": "WL",
+          "output": "Flag",
+          "source": "Windows device registry or Linux Bluetooth device directory"
+        },
+        {
+          "description": "The number of hardware configurations in the Windows registry.",
+          "id": "256358e3",
+          "name": "Hardware profiles",
+          "os": "W",
+          "output": "Value",
+          "source": "HardwareConfig keys"
+        },
+        {
+          "description": "Two bitmasks for speculative execution protections and kernel address isolation.",
+          "id": "779f68f5",
+          "name": "CPU security mitigations",
+          "os": "W",
+          "output": "Flag",
+          "source": "SpeculationControlFlags and KernelVaShadowFlags"
+        },
+        {
+          "description": "The program reads a 64-bit number. Its meaning is unclear.",
+          "id": "a41716b4",
+          "name": "Unidentified 64-bit value",
+          "os": "WML",
+          "output": "Value",
+          "source": "Native query “j”"
+        },
+        {
+          "description": "The program reads a signed 32-bit number. Its meaning is unclear.",
+          "id": "0f62b19b",
+          "name": "Unidentified 32-bit value",
+          "os": "W",
+          "output": "Value",
+          "source": "Windows native query “y”"
+        }
+      ],
+      "slug": "hardware",
+      "title": "Hardware \u0026 firmware"
+    },
+    {
+      "fields": [
+        {
+          "description": "An estimate in hours. Windows provides an installation date. The other paths use a setup file or machine ID file’s modification time, which can change independently of installation.",
+          "id": "932830b3",
+          "name": "OS installation age",
+          "os": "WML",
+          "output": "Value",
+          "source": "InstallDate, .AppleSetupDone or /etc/machine-id"
+        },
+        {
+          "description": "The macOS or Windows version or the Linux kernel release.",
+          "id": "639c0510",
+          "name": "System version",
+          "os": "WML",
+          "output": "Value",
+          "source": "kern.osproductversion, Windows CurrentVersion or /proc/sys/kernel/osrelease"
+        },
+        {
+          "description": "The OS build identifier, including the update revision on Windows.",
+          "id": "7ed5d8bf",
+          "name": "System build",
+          "os": "WM",
+          "output": "Value",
+          "source": "SystemVersion.plist or BuildLabEx and UBR"
+        },
+        {
+          "description": "The distribution ID and version.",
+          "id": "bb50e5a3",
+          "name": "Linux distribution",
+          "os": "L",
+          "output": "Value",
+          "source": "/etc/os-release"
+        },
+        {
+          "description": "The installed edition, such as Core or Professional.",
+          "id": "7fcff9e8",
+          "name": "Windows edition",
+          "os": "W",
+          "output": "Value",
+          "source": "EditionID"
+        },
+        {
+          "description": "Whether Windows is a client, server, Server Core or other installation.",
+          "id": "0738869a",
+          "name": "Installation type",
+          "os": "W",
+          "output": "Category",
+          "source": "InstallationType"
+        },
+        {
+          "description": "Whether Windows shows signs of Insider program enrollment.",
+          "id": "f4313b5a",
+          "name": "Windows Insider",
+          "os": "W",
+          "output": "Flag",
+          "source": "WindowsSelfHost branch settings"
+        },
+        {
+          "description": "Whether Windows is configured as a shared PC or a portable installation.",
+          "id": "80763f2d",
+          "name": "Shared or portable PC",
+          "os": "W",
+          "output": "Flag",
+          "source": "SharedPCMode and PortableOperatingSystem"
+        },
+        {
+          "description": "Whether a Windows setup marker for a cloned operating system is present.",
+          "id": "11bd1fcb",
+          "name": "Cloned installation",
+          "os": "W",
+          "output": "Flag",
+          "source": "Setup CloneTag"
+        },
+        {
+          "description": "The number of entries for previous versions of Windows after in-place upgrades.",
+          "id": "68e8ee73",
+          "name": "Windows upgrades",
+          "os": "W",
+          "output": "Value",
+          "source": "Setup registry keys beginning with Source OS"
+        },
+        {
+          "description": "The Windows boot counter.",
+          "id": "a0a6a84b",
+          "name": "Boot count",
+          "os": "W",
+          "output": "Value",
+          "source": "PrefetchParameters BootId"
+        },
+        {
+          "description": "How many minutes have elapsed since the system started.",
+          "id": "ca48d4d6",
+          "name": "Uptime",
+          "os": "WML",
+          "output": "Value",
+          "source": "kern.boottime, GetTickCount64 or /proc/uptime"
+        },
+        {
+          "description": "The installation type, including App Translocation on macOS and Squirrel or MSIX on Windows. The Linux branch supplies a fixed deb label.",
+          "id": "b77bc7b5",
+          "name": "Installation channel",
+          "os": "WML",
+          "output": "Category",
+          "source": "App path or GetCurrentPackageFamilyName"
+        },
+        {
+          "description": "The MSIX publisher identifier, if present.",
+          "id": "1fd57406",
+          "name": "Package publisher",
+          "os": "W",
+          "output": "Value",
+          "source": "GetCurrentPackageFamilyName"
+        },
+        {
+          "description": "The versions of Electron and Chromium that Claude is using.",
+          "id": "596cae42",
+          "name": "Runtime versions",
+          "os": "WML",
+          "output": "Value",
+          "source": "process.versions"
+        },
+        {
+          "description": "The application’s own version string.",
+          "id": "b8e471cf",
+          "name": "Claude Desktop version",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d224"
+          ],
+          "source": "Electron app.getVersion via d224"
+        },
+        {
+          "description": "Hours since the app’s recorded commit time.",
+          "id": "13b1c991",
+          "name": "Age of the build",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d225"
+          ],
+          "source": "Build timestamp via d225"
+        },
+        {
+          "description": "The startup timestamp of the main application bundle, in milliseconds.",
+          "id": "6b215adc",
+          "name": "Application start time",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d226"
+          ],
+          "source": "Main bundle timestamp via d226"
+        },
+        {
+          "description": "Whether Claude received its startup flag.",
+          "id": "d5ed5809",
+          "name": "Launch at startup",
+          "os": "WML",
+          "output": "Flag",
+          "related": [
+            "d222"
+          ],
+          "source": "Process arguments via d222"
+        },
+        {
+          "description": "The program can copy an array supplied by the wrapper. We found no code populating it in the archived Windows wrapper.",
+          "id": "8683b9d0",
+          "name": "Optional array",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d223"
+          ],
+          "source": "Optional d223 input"
+        },
+        {
+          "description": "An internal flag passed through from Electron. Its meaning is unclear.",
+          "id": "8a2bba4f",
+          "name": "Application flag",
+          "os": "WML",
+          "output": "Flag",
+          "related": [
+            "d10"
+          ],
+          "source": "Wrapper d10"
+        },
+        {
+          "description": "An internal value passed through from Electron. Its meaning is unclear.",
+          "id": "8fea3b41",
+          "name": "Application value",
+          "os": "WML",
+          "output": "Value",
+          "related": [
+            "d130"
+          ],
+          "source": "Wrapper d130"
+        },
+        {
+          "description": "Whether Claude’s user data directory differs from the expected location.",
+          "id": "a1ed83e5",
+          "name": "Custom data directory",
+          "os": "WML",
+          "output": "Flag",
+          "related": [
+            "d28"
+          ],
+          "source": "Electron paths via d28"
+        },
+        {
+          "description": "The age of Claude’s user data directory in hours.",
+          "id": "02f7efb5",
+          "name": "Data directory age",
+          "os": "WML",
+          "output": "Value",
+          "source": "Filesystem metadata for the userData path supplied by Electron"
+        }
+      ],
+      "slug": "system",
+      "title": "OS \u0026 application"
+    },
+    {
+      "fields": [
+        {
+          "description": "Whether the system reports that a hypervisor is running.",
+          "id": "66be07c5",
+          "name": "Hypervisor present",
+          "os": "WML",
+          "output": "Flag",
+          "source": "CPUID or kern.hv_vmm_present"
+        },
+        {
+          "description": "The vendor string reported by the hypervisor, such as Microsoft, VMware or KVM.",
+          "id": "987d948a",
+          "name": "Hypervisor vendor",
+          "os": "WL",
+          "output": "Value",
+          "source": "CPUID"
+        },
+        {
+          "description": "Whether the partition has permission to create other partitions, an indication that it is the Hyper-V root partition.",
+          "id": "c5e65da8",
+          "name": "Hyper-V host or guest",
+          "os": "WL",
+          "output": "Flag",
+          "source": "Hyper-V processor information"
+        },
+        {
+          "description": "Whether the BIOS identifies the computer as a virtual machine.",
+          "id": "92af5a68",
+          "name": "Virtual machine flag",
+          "os": "W",
+          "output": "Flag",
+          "source": "SMBIOS Type 0"
+        },
+        {
+          "description": "Whether the host exposes virtualization support or a KVM device.",
+          "id": "5971dbec",
+          "name": "Virtualization support",
+          "os": "WML",
+          "output": "Flag",
+          "source": "kern.hv_support, Windows processor features or /dev/kvm"
+        },
+        {
+          "description": "Labels for installed services associated with Hyper-V, VMware, VirtualBox, QEMU, Parallels, Xen, AWS, Google Cloud and Azure.",
+          "id": "176f9a08",
+          "name": "Virtual machine and cloud services",
+          "os": "W",
+          "output": "Category",
+          "source": "Windows service registry entries"
+        },
+        {
+          "description": "Labels for desktop management software including FSLogix, Citrix and Omnissa.",
+          "id": "c8437475",
+          "name": "Virtual desktops",
+          "os": "W",
+          "output": "Category",
+          "source": "Windows service registry entries"
+        },
+        {
+          "description": "Whether the Windows process appears to run under the Wine compatibility layer.",
+          "id": "ed2379c8",
+          "name": "Wine",
+          "os": "W",
+          "output": "Flag",
+          "source": "Windows runtime library"
+        },
+        {
+          "description": "The environment type, including Docker, Podman, WSL, LXC, systemd, Flatpak and Snap.",
+          "id": "5bcd5499",
+          "name": "Linux containers and sandboxes",
+          "os": "L",
+          "output": "Category",
+          "source": "Linux system files, kernel release and environment"
+        }
+      ],
+      "slug": "virtual",
+      "title": "Virtual machines"
+    },
+    {
+      "fields": [
+        {
+          "description": "The numeric part of the operating system version.",
+          "id": "d1",
+          "name": "OS version",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "process.getSystemVersion"
+        },
+        {
+          "description": "The build and update revision joined with a plus sign.",
+          "id": "d2",
+          "name": "OS build",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "Windows build information"
+        },
+        {
+          "description": "The architecture of the Claude process.",
+          "id": "d3",
+          "name": "Process architecture",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "process.arch"
+        },
+        {
+          "description": "Whether the app is running under ARM64 translation.",
+          "id": "d4",
+          "name": "ARM translation",
+          "os": "W",
+          "output": "Flag",
+          "route": "Outer report",
+          "source": "app.runningUnderARM64Translation"
+        },
+        {
+          "description": "The first processor’s model, omitted under ARM64 translation.",
+          "id": "d5",
+          "name": "CPU model",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "os.cpus"
+        },
+        {
+          "description": "The number of logical processors, omitted above 32.",
+          "id": "d6",
+          "name": "Logical processors",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "os.cpus"
+        },
+        {
+          "description": "The total RAM in MiB, rounded to the nearest whole number.",
+          "id": "d7",
+          "name": "System memory",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "os.totalmem"
+        },
+        {
+          "description": "Up to four vendor and device ID pairs.",
+          "id": "d8",
+          "name": "Graphics processors",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "app.getGPUInfo"
+        },
+        {
+          "description": "The active graphics driver’s version or the first available version.",
+          "id": "d9",
+          "name": "Graphics driver",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "app.getGPUInfo"
+        },
+        {
+          "description": "An internal app flag. Its meaning is unclear.",
+          "id": "d10",
+          "name": "Application flag",
+          "os": "W",
+          "output": "Flag",
+          "related": [
+            "8a2bba4f"
+          ],
+          "route": "Program input",
+          "source": "Wrapper function t.a4t"
+        },
+        {
+          "description": "A sorted list of up to eight screens with size, refresh rate, scale up to 200% and internal or external status.",
+          "id": "d11",
+          "name": "Display configuration",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "screen.getAllDisplays"
+        },
+        {
+          "description": "The color depth of the primary display.",
+          "id": "d12",
+          "name": "Color depth",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "screen.getPrimaryDisplay"
+        },
+        {
+          "description": "Time since boot in whole minutes.",
+          "id": "d13",
+          "name": "Uptime",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "os.uptime"
+        },
+        {
+          "description": "The system locale.",
+          "id": "d18",
+          "name": "Interface locale",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "app.getSystemLocale"
+        },
+        {
+          "description": "The country code associated with the locale.",
+          "id": "d19",
+          "name": "Country setting",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "app.getLocaleCountryCode"
+        },
+        {
+          "description": "Up to four preferred system languages.",
+          "id": "d20",
+          "name": "Preferred languages",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "app.getPreferredSystemLanguages"
+        },
+        {
+          "description": "The system’s IANA time zone name.",
+          "id": "d21",
+          "name": "Time zone",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "Intl.DateTimeFormat"
+        },
+        {
+          "description": "Whether the computer is currently on battery power.",
+          "id": "d22",
+          "name": "Battery power",
+          "os": "W",
+          "output": "Flag",
+          "route": "Outer report",
+          "source": "powerMonitor.isOnBatteryPower"
+        },
+        {
+          "description": "The wrapper groups idle time at thresholds of one minute, ten minutes and one hour.",
+          "id": "d23",
+          "name": "Idle time",
+          "os": "W",
+          "output": "Category",
+          "route": "Outer report",
+          "source": "System idle time"
+        },
+        {
+          "description": "Whether the screen is locked.",
+          "id": "d24",
+          "name": "Screen lock",
+          "os": "W",
+          "output": "Flag",
+          "route": "Outer report",
+          "source": "System lock status"
+        },
+        {
+          "description": "Three flags record whether Developer Tools are allowed, whether they’re open and whether a Node inspector URL exists.",
+          "id": "d25",
+          "name": "Developer tools",
+          "os": "W",
+          "output": "Flag",
+          "related": [
+            "0bdefda7"
+          ],
+          "route": "Program input",
+          "source": "Electron webContents and Node.js inspector"
+        },
+        {
+          "description": "Whether the app uses an unexpected directory for its user data.",
+          "id": "d28",
+          "name": "Custom data directory",
+          "os": "W",
+          "output": "Flag",
+          "related": [
+            "a1ed83e5"
+          ],
+          "route": "Program input",
+          "source": "userData and appData paths"
+        },
+        {
+          "description": "A value from an internal function. We couldn’t confirm its meaning.",
+          "id": "d29",
+          "name": "Installation setting",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "Wrapper function t.PLn"
+        },
+        {
+          "description": "The name of Electron’s storage backend or a label for OS storage or no storage.",
+          "id": "d31",
+          "name": "Key storage service",
+          "os": "W",
+          "output": "Category",
+          "related": [
+            "85c2b3a4"
+          ],
+          "route": "Program input",
+          "source": "Electron safeStorage"
+        },
+        {
+          "description": "The app can sign a transcript tied to the account, challenge and report using a hardware key. It sends a public key and signature or an error code.",
+          "id": "d39",
+          "name": "Hardware signature",
+          "os": "W",
+          "output": "Value",
+          "route": "Signature",
+          "source": "hardwareKeyGetOrCreate and hardwareKeySign"
+        },
+        {
+          "description": "Whether Windows considers the process token elevated.",
+          "id": "d40",
+          "name": "Administrator privileges",
+          "os": "W",
+          "output": "Flag",
+          "route": "Outer report",
+          "source": "isWindowsTokenElevated"
+        },
+        {
+          "description": "The computer’s product name.",
+          "id": "d45",
+          "name": "Product name",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "Windows BIOS registry, SystemProductName"
+        },
+        {
+          "description": "The computer manufacturer.",
+          "id": "d46",
+          "name": "Manufacturer",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "Windows BIOS registry, SystemManufacturer"
+        },
+        {
+          "description": "The total capacity in gigabytes of the filesystem containing the home directory.",
+          "id": "d59",
+          "name": "Home filesystem size",
+          "os": "W",
+          "output": "Value",
+          "route": "Outer report",
+          "source": "fs.statfs and os.homedir"
+        },
+        {
+          "description": "Whether the app is running in a remote desktop session.",
+          "id": "d68",
+          "name": "Remote session",
+          "os": "W",
+          "output": "Flag",
+          "route": "Outer report",
+          "source": "cuIsRemoteSession"
+        },
+        {
+          "description": "The wrapper checks whether it can open an existing token. When needed it can generate a random replacement and pass the token and its status separately to the program.",
+          "id": "d129",
+          "name": "Saved token status",
+          "os": "W",
+          "output": "Category",
+          "related": [
+            "1e336a91",
+            "5237b699"
+          ],
+          "route": "Program input",
+          "source": "Electron safeStorage and umber-finch-3"
+        },
+        {
+          "description": "An internal value whose meaning is unclear.",
+          "id": "d130",
+          "name": "Application value",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "8fea3b41"
+          ],
+          "route": "Program input",
+          "source": "Wrapper function t.Wsn"
+        },
+        {
+          "description": "For five seconds the listener counts key presses, mouse button presses, movements and wheel events in Claude’s main window. The counts contain no characters or coordinates.",
+          "id": "d176",
+          "name": "Keyboard and mouse activity",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "fc9abe1d"
+          ],
+          "route": "Program input",
+          "source": "Electron webContents input-event"
+        },
+        {
+          "description": "For five seconds the listener sorts mouse button presses into three counters using a native return code.",
+          "id": "d177",
+          "name": "Mouse click counters",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "5c7fe50c"
+          ],
+          "route": "Program input",
+          "source": "Electron input-event and umberFinchNow"
+        },
+        {
+          "description": "Whether Claude was started with the startup argument.",
+          "id": "d222",
+          "name": "Startup flag",
+          "os": "W",
+          "output": "Flag",
+          "related": [
+            "d5ed5809"
+          ],
+          "route": "Program input",
+          "source": "process.argv"
+        },
+        {
+          "description": "The wrapper names this field and the program accepts it. The archived wrapper has no corresponding getter.",
+          "id": "d223",
+          "name": "Optional array",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "8683b9d0"
+          ],
+          "route": "Program input",
+          "source": "Wrapper field list"
+        },
+        {
+          "description": "The running app’s version.",
+          "id": "d224",
+          "name": "Claude Desktop version",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "b8e471cf"
+          ],
+          "route": "Program input",
+          "source": "app.getVersion"
+        },
+        {
+          "description": "Hours elapsed since the commit used for the build.",
+          "id": "d225",
+          "name": "Build age",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "13b1c991"
+          ],
+          "route": "Program input",
+          "source": "commitTimestamp"
+        },
+        {
+          "description": "When the main application bundle began to run, in milliseconds.",
+          "id": "d226",
+          "name": "Application start time",
+          "os": "W",
+          "output": "Value",
+          "related": [
+            "6b215adc"
+          ],
+          "route": "Program input",
+          "source": "__claudeMainBundleStartMs"
+        }
+      ],
+      "slug": "wrapper",
+      "title": "Windows wrapper"
+    }
+  ],
+  "matches": {
+    "fa8592e5": {
+      "labels": {
+        "account_switcher": [
+          "cc-switch"
+        ],
+        "adb": [
+          "adb"
+        ],
+        "adspower": [
+          "adspower",
+          "sunbrowser"
+        ],
+        "android_player": [
+          "bluestacks",
+          "dnplayer",
+          "hd-player",
+          "ldplayer",
+          "memu",
+          "mumu",
+          "nox"
+        ],
+        "anydesk": [
+          "anydesk"
+        ],
+        "api_relay": [
+          "clewd",
+          "cli-proxy-api",
+          "cliproxy",
+          "new-api",
+          "one-api",
+          "sub2api"
+        ],
+        "bitbrowser": [
+          "bitbrowser"
+        ],
+        "burp": [
+          "burpsuite"
+        ],
+        "camoufox": [
+          "camoufox"
+        ],
+        "charles": [
+          "charles"
+        ],
+        "chrome_remote": [
+          "chrome-remote",
+          "remoting_"
+        ],
+        "clash": [
+          "clash",
+          "clash-",
+          "clash verge",
+          "clashx",
+          "flclash",
+          "mihomo"
+        ],
+        "debugger": [
+          "cheatengine",
+          "ghidra",
+          "ida64",
+          "x64dbg"
+        ],
+        "dolphin_anty": [
+          "anty",
+          "dolphin_anty"
+        ],
+        "fiddler": [
+          "fiddler"
+        ],
+        "frida": [
+          "frida",
+          "frida-"
+        ],
+        "gologin": [
+          "gologin",
+          "orbita"
+        ],
+        "headless_browser": [
+          "chrome-headless",
+          "headless_shell"
+        ],
+        "hubstudio": [
+          "hubstudio"
+        ],
+        "incogniton": [
+          "incogniton"
+        ],
+        "ix_browser": [
+          "ixbrowser"
+        ],
+        "kameleo": [
+          "kameleo"
+        ],
+        "mesh_agent": [
+          "meshagent"
+        ],
+        "mitmproxy": [
+          "mitmproxy",
+          "mitmdump",
+          "mitmweb"
+        ],
+        "morelogin": [
+          "morelogin"
+        ],
+        "multilogin": [
+          "multilogin"
+        ],
+        "nomachine": [
+          "nomachine",
+          "nxserver"
+        ],
+        "parsec": [
+          "parsec",
+          "parsecd"
+        ],
+        "proxifier": [
+          "proxifier"
+        ],
+        "proxyman": [
+          "proxyman"
+        ],
+        "reqable": [
+          "reqable"
+        ],
+        "roxy_browser": [
+          "roxybrowser"
+        ],
+        "rpa": [
+          "shadowbot",
+          "uipath"
+        ],
+        "rustdesk": [
+          "rustdesk"
+        ],
+        "sandboxie": [
+          "sandboxie",
+          "sbiesvc"
+        ],
+        "scrcpy": [
+          "scrcpy"
+        ],
+        "screenconnect": [
+          "screenconnect"
+        ],
+        "shadowsocks": [
+          "shadowsocks",
+          "shadowrocket",
+          "ss-local",
+          "sslocal"
+        ],
+        "sing_box": [
+          "sing-box",
+          "hiddify",
+          "nekobox",
+          "nekoray"
+        ],
+        "splashtop": [
+          "splashtop"
+        ],
+        "sunlogin": [
+          "sunlogin"
+        ],
+        "surge": [
+          "surge"
+        ],
+        "teamviewer": [
+          "teamviewer"
+        ],
+        "todesk": [
+          "todesk",
+          "todesk_"
+        ],
+        "tunnel": [
+          "cloudflared",
+          "frpc",
+          "ngrok"
+        ],
+        "ultraviewer": [
+          "ultraviewer"
+        ],
+        "undetectable": [
+          "undetectable"
+        ],
+        "v2ray": [
+          "v2ray",
+          "xray"
+        ],
+        "vm_host": [
+          "prl_vm_app",
+          "vboxheadless",
+          "virtualboxvm",
+          "vmware-vmx"
+        ],
+        "vmlogin": [
+          "vmlogin"
+        ],
+        "vnc": [
+          "tvnserver",
+          "ultravnc",
+          "winvnc",
+          "x11vnc",
+          "tigervnc",
+          "tightvnc",
+          "vncserver"
+        ],
+        "webdriver": [
+          "chromedriver",
+          "geckodriver",
+          "msedgedriver"
+        ],
+        "xrdp": [
+          "xrdp"
+        ],
+        "xvfb": [
+          "xvfb"
+        ]
+      },
+      "note": "We identified 106 of 146 process name patterns. The names below include partial matches. The remaining 40 patterns are unknown.",
+      "title": "Process names"
+    },
+    "fbf37e73": {
+      "labels": {
+        "anka": [
+          "veertu"
+        ],
+        "aws": [
+          "com.amazon.ec2",
+          "com.amazon.aws.ssm"
+        ],
+        "macstadium": [
+          ".orka",
+          "macstadium"
+        ],
+        "parallels": [
+          "com.parallels.vm."
+        ],
+        "scaleway": [
+          "scaleway"
+        ],
+        "tart": [
+          "cirruslabs"
+        ],
+        "vmware": [
+          "com.vmware.launchd.tools"
+        ]
+      },
+      "note": "We identified nine of ten patterns for macOS launch daemon names. One pattern remains unknown.",
+      "title": "Daemon names"
+    },
+    "fdcac51e": {
+      "labels": {
+        "adb": [
+          "5037"
+        ],
+        "adspower": [
+          "50325"
+        ],
+        "api_relay": [
+          "8317",
+          "19198",
+          "47810"
+        ],
+        "bitbrowser": [
+          "54345"
+        ],
+        "clash": [
+          "7890",
+          "7891",
+          "7897",
+          "17890",
+          "17891"
+        ],
+        "devtools": [
+          "9222"
+        ],
+        "other": [
+          "18960",
+          "18965"
+        ],
+        "rdp": [
+          "3389"
+        ],
+        "socks": [
+          "1080",
+          "1086"
+        ],
+        "squid": [
+          "3128"
+        ],
+        "ssh": [
+          "22"
+        ],
+        "v2ray": [
+          "10808",
+          "10809"
+        ],
+        "vnc": [
+          "5900",
+          "5901",
+          "6080"
+        ],
+        "webdriver": [
+          "4444",
+          "4723",
+          "9515"
+        ]
+      },
+      "note": "We identified all 27 ports. The two entries labeled “other” first appear in the newer of the two programs.",
+      "title": "TCP ports"
+    }
+  },
+  "platforms": {
+    "L": "Linux",
+    "M": "macOS",
+    "W": "Windows"
+  },
+  "scope": "The program fields describe code in the second encrypted block (index 1). The Windows wrapper has separate IDs, some of which supply values to the program. These entries do not establish which checks ran on any account.",
+  "version": "20.3155.1"
+}

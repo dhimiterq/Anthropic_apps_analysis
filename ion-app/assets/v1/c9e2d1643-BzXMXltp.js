@@ -1,0 +1,1 @@
+import{nV}from"./shared-160-CCG7klEo.js";var gM=nV(()=>null),PQ;function eN(e){gM.set(e),wo()}function wo(){clearTimeout(PQ),PQ=setTimeout(()=>gM.set(null),6e4)}export{eN,gM,wo};

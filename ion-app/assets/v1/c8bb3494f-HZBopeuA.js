@@ -1,0 +1,1 @@
+import{Nt}from"./shared-160-CCG7klEo.js";function fV(e){return Nt(e)&&!!e?.capabilities.includes("chat")&&!e.capabilities.includes("api")}var H$="user:sessions:claude_code",_V=["user:profile",H$];export{H$,_V,fV};

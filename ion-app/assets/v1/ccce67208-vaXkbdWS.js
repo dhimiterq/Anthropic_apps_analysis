@@ -1,0 +1,1 @@
+function XS(e,t){let n;return{kind:"flipbook",name:e,parse(){return n??=JSON.parse(t)}}}export{XS};

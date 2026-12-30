@@ -1,0 +1,1 @@
+import{t5}from"./cb84d9127-i1uqcOvf.js";function Py(e,t){var{entrypoint:n,historical:r}=e;return!r&&(n===void 0||/^(remote|sdk-ts$)/.test(String(n)))&&!!t?.tags?.some(e=>t5(e)==="b48a38450e999d136c21167610cf0415")}export{Py};

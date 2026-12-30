@@ -1,0 +1,1 @@
+import{jU}from"./shared-8-CUly25FG.js";import{W_}from"./cc4f63639-DW0a7Cc4.js";import"./c4300e9db-DViituKG.js";function WS(e){return e.type==="user"&&(e.origin?.kind??"human")==="human"&&!W_(e)&&jU(e)}var a2=Symbol("personsOwnRows");function k_(e){return WS(e)&&(e.inbound_origin??null)===null}export{WS,a2,k_};

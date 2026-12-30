@@ -1,0 +1,1 @@
+import{ic}from"./shared-3-Cm9yW42Q.js";function w$(e){for(let t=e.parentElement;t;t=t.parentElement){let n=t.querySelector("h1");if(n&&e.compareDocumentPosition(n)&Node.DOCUMENT_POSITION_PRECEDING)return ic(n,"focus-visible:outline-hidden focus-visible:shadow-focus rounded"),n}return null}export{w$};

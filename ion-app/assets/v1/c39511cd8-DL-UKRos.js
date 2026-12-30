@@ -1,0 +1,1 @@
+import{Ys,t$}from"./shared-160-CCG7klEo.js";import{BB}from"./shared-0-Daxxal_x.js";var Dp=Ys(!1);BB("projects-setup-starting",L0,{holdsClientNavigation:!1});function L0(){return Dp.read()}function W5(){return t$(Dp)}export{Dp,L0,W5};

@@ -1,0 +1,1 @@
+import{An}from"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import"./c64f6275f-9t3YPN9M.js";function N7(e){return Object.fromEntries(e.filter(({id:e,thread_root_id:t})=>e!==t).map(({id:e,created_at:t})=>An(e,t)))}export{N7};

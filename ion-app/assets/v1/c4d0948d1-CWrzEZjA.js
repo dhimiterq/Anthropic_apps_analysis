@@ -1,0 +1,1 @@
+import{Go}from"./shared-160-CCG7klEo.js";import"./shared-0-Daxxal_x.js";var im=class extends Go{constructor(e,t,n,r){super(e,t,r),this.fnName="wiggle_download_file",this.name="WiggleFileHttpError",this.status=e,this.serverReason=n}};export{im};

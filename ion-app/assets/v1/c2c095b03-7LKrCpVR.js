@@ -1,0 +1,1 @@
+var cf=new WeakSet;function g0(e){return cf.delete(e),()=>{cf.add(e)}}function Cc(e){return!!e&&cf.has(e)}export{Cc,g0};

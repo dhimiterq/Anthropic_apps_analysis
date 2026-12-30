@@ -1,0 +1,1 @@
+import{gC,px}from"./shared-26-7U12XN3i.js";function gS(){return gC("ip_allowlist_pointer_toast",!0,px),null}export{gS as IpAllowlistPointerDay};

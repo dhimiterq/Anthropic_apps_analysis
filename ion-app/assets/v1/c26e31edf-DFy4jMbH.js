@@ -1,0 +1,1 @@
+import{gm,uq}from"./shared-0-Daxxal_x.js";var ER=new WeakMap;function HX(e,t,n){if(n===void 0||!Object.hasOwn(e.remoteServers,t)||gm(e.remoteTools,t)?.some(e=>e.name===n.name))return e;let r=uq(ER,e,()=>new WeakMap);return uq(r,n,()=>({...e,remoteTools:{...e.remoteTools,[t]:[...gm(e.remoteTools,t)??[],n]}}))}export{HX};

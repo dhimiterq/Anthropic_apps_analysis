@@ -1,0 +1,1 @@
+import{An}from"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import"./shared-160-CCG7klEo.js";import"./shared-27-B_MzDGeF.js";import"./vendor-query-D2mvfL9R.js";var _v={proxyKeys:(e,t)=>An("self-hosted-runners","proxy-keys",e,t)};export{_v};

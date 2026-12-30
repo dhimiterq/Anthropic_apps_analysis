@@ -1,0 +1,1 @@
+import{hl}from"./shared-0-Daxxal_x.js";var xj=new Set,Z9=new Set;function eu(e){return xj.has(hl(e))}function fj(e){return Z9.add(e),()=>{Z9.delete(e)}}export{Z9,eu,fj,xj};

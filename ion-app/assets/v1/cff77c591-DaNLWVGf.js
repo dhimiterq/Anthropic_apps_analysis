@@ -1,0 +1,1 @@
+import"./shared-1-ocX01mgy.js";import"./c9081d688-CMdh85Pb.js";import{uB}from"./shared-3-Cm9yW42Q.js";function QE(){return uB()?.principalDisplayName}export{QE};

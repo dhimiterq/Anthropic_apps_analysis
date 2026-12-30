@@ -1,0 +1,1 @@
+import{An,__,gl}from"./vendor-frame-D-57CNVp.js";import{J9,N0}from"./shared-frame-DZwuy5f1.js";import{RR}from"./shared-32-C1oeVz77.js";import{fB}from"./shared-8-CUly25FG.js";function bi(e){let $=J9(1),{onParts:t}=e;return __(()=>t(fB),An(t)),N0($,0,0)||($[0]=gl(RR,{logsHoldoutExposure:!1}))}export{bi as SmallPageZoneManager};

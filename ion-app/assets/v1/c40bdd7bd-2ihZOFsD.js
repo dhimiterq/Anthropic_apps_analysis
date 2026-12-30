@@ -1,0 +1,1 @@
+var hn={disconnected:0,connecting:1,connected:2};export{hn};

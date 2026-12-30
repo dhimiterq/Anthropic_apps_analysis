@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";function xK(){let e=new Map;return{get:t=>e.get(t),set:(t,n)=>{e.set(t,n)}}}var nl=eK(null);export{nl,xK};

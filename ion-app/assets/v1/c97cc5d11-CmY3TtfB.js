@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J1,J9,K1}from"./shared-frame-DZwuy5f1.js";import{J6}from"./shared-3-Cm9yW42Q.js";var Gd=J6("p10x9gjq",e=>{Gd=e});function wb(e){let $=J9(2);return J1($,0,e)?K1($,0,e,Gd&&c9(Gd,{...e})):$[1]}export{wb as SatinFiddleCard};

@@ -1,0 +1,1 @@
+import{Us}from"./cc4f63639-DW0a7Cc4.js";function _l(e){return e.type==="system"&&e.subtype==="init"||e.type==="env_manager_log"&&e.data?.extra?.step_id==="start_cc"&&e.data.extra.step_status==="started"||e.type==="assistant"&&!Us(e)}export{_l};

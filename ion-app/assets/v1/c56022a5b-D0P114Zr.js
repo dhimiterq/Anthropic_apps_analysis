@@ -1,0 +1,1 @@
+import{IE,it}from"./vendor-zod-B0qOzKqy.js";import{t7}from"./shared-160-CCG7klEo.js";var yr=it({fps:IE().min(0)}),ZG={fps:1};function yA(){return t7("cowork_activity_panel_live_preview",ZG,yr)?.fps??ZG.fps}export{yA};

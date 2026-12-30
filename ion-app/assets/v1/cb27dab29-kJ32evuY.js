@@ -1,0 +1,1 @@
+import"./shared-8-CUly25FG.js";function N7(e){return e.kind==="text"||e.kind==="narration_summary"}function EC(e){return e.serverNotice===!0}function tU(e){return"ev"in e}function rn(e){return e.channel?.transport===void 0&&e.channel?.storedForAuthor!==!0}export{EC,N7,rn,tU};

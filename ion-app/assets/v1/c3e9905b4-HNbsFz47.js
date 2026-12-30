@@ -1,0 +1,1 @@
+import"./shared-0-Daxxal_x.js";import"./shared-12-tj5Z8lNP.js";import{vr}from"./c77dd620d-CZz9QfIc.js";import"./ce311b43f-CUCE9Qz6.js";function QP(e,t,n,r){return vr(e,t.map(e=>({name:e.name,file:e})),n,r)}export{QP};

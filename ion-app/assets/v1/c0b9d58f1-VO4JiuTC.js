@@ -1,0 +1,1 @@
+import"./shared-3-Cm9yW42Q.js";import"./shared-0-Daxxal_x.js";import"./shared-8-CUly25FG.js";import{KO}from"./c3547e30a-CiiioU5H.js";import"./cd8cf6d19-DrFgXWeX.js";function xO(e){return e==="Artifact"||KO(e)}export{xO};

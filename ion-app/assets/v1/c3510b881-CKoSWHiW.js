@@ -1,0 +1,1 @@
+import{aQ}from"./shared-0-Daxxal_x.js";import"./shared-1-ocX01mgy.js";import{wG}from"./shared-19-2yWz2j55.js";var bC=["drive","docs","sheets","slides"];function g3(e){return aQ(e)==="gdrive"?"drive":wG(e)}var T3=["gmail","calendar",...bC];function qT(e){switch(aQ(e)){case"gmail":return"gmail";case"gcal":return"calendar";default:return g3(e)}}export{T3,bC,g3,qT};

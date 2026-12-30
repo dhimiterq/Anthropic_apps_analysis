@@ -1,0 +1,3 @@
+(function (exports, require, module, __filename, __dirname) { "use strict";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:{},t="Error\n      at x ("+__filename+":1:1)";t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="929350e1-09f6-484e-8f05-ac6b8e133f48",e._sentryDebugIdIdentifier="sentry-dbid-929350e1-09f6-484e-8f05-ac6b8e133f48")})()}catch{}const e=require("./index.chunk-5xh687h2.js");var t=Symbol("awaitingSignIn"),n=class extends Error{constructor(n,r){super(n.kind==="hostkey"?e.YE:e.WE,r),this.name="ConnectAwaitingSignInError",this[t]=n}};exports.n=function(e){return e instanceof n?e[t]:void 0},exports.t=n;
+//# sourceMappingURL=index.chunk-i1kwfnoi.js.map
+}).apply(this,arguments);

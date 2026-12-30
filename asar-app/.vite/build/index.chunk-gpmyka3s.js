@@ -1,0 +1,12 @@
+(function (exports, require, module, __filename, __dirname) { "use strict";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:{},t="Error\n      at x ("+__filename+":1:1)";t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="6cfd56d1-a77a-46a3-9318-6a47ed8e0826",e._sentryDebugIdIdentifier="sentry-dbid-6cfd56d1-a77a-46a3-9318-6a47ed8e0826")})()}catch{}require("./index.chunk-f5nm5rfn.js");const e=require("./index.chunk-5xh687h2.js"),t=require("./index.chunk-kc7u3ov3.js"),n=require("./index.chunk-nfbndn6k.js");let r=require("electron");var i="attached-pdfs",a=100,o=1048576,s="https://attached-pdf.invalid/",c=e.hzn(e.Dzn({text:e.Nzn(),hasPictures:e.gzn()})).min(1).max(a).optional(),l=!1;function u(){if(!l){let t=r.session.fromPartition(i);e.gsn.add(t),n.n(t),t.webRequest.onBeforeRequest(({url:e},t)=>t({cancel:e!==s})),t.protocol.handle("https",()=>new Response('<!doctype html><meta charset="utf-8">',{headers:{"Content-Type":"text/html","Content-Security-Policy":"default-src 'none'; script-src 'unsafe-inline'",...e.non}})),l=!0}let a=new r.WebContentsView({webPreferences:{sandbox:!0,contextIsolation:!0,nodeIntegration:!1,devTools:!1,backgroundThrottling:!1,partition:i}});t.t(a,i);let o=a.webContents;return o.setWindowOpenHandler(()=>({action:"deny"})),o.on("will-navigate",e=>e.preventDefault()),o}async function d(e,t){let{CHARACTER_MAPS:n,SCRIPTS:r}=await Promise.resolve().then(()=>require("./index.chunk-mdat0i6n.js"));return await e.loadURL(s),await e.executeJavaScript(`new Promise((resolve) => {
+      globalThis.hasLoaded = resolve;
+      for (const text of ${JSON.stringify([...r,"hasLoaded()"])}) {
+        const script = document.createElement("script");
+        script.type = "module";
+        script.async = false; // so that they run in their order
+        script.textContent = text;
+        document.head.append(script);
+      }
+    })`),e.executeJavaScript(`readPages("${t.toString("base64")}", ${JSON.stringify(n)}, ${a}, ${o})`)}exports.readPdf=async function(t,n){let r=u(),i=!0,a=d(r,t).finally(()=>i=!1);try{let{data:t}=c.safeParse(await e.QNn(a,n,void 0));return t&&t.reduce((e,{text:t})=>e+t.length,0)<=o?t:void 0}catch{return}finally{r.isDestroyed()||(i&&!e.Kvt(r,()=>!0,()=>!0).signaled&&r.forcefullyCrashRenderer(),r.close())}};
+//# sourceMappingURL=index.chunk-gpmyka3s.js.map
+}).apply(this,arguments);

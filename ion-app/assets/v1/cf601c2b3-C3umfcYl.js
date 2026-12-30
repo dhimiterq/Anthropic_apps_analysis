@@ -1,0 +1,1 @@
+import{gl,oq}from"./vendor-frame-D-57CNVp.js";import{G1,J9,N1}from"./shared-frame-DZwuy5f1.js";import{BX}from"./shared-12-tj5Z8lNP.js";import{PX}from"./cc14e62db-Bysf-KRI.js";function e0(e){let $=J9(3),{onRecord:t,children:n}=e,r=N1($,0,t,e=>gl(PX,{entry:"large_code_note",onRecord:t,children:e}));return G1($,2,oq(BX,r,n))}export{e0};

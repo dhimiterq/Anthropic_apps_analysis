@@ -1,0 +1,1 @@
+import{eK}from"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import{GM}from"./shared-160-CCG7klEo.js";import"./shared-8-CUly25FG.js";import"./shared-19-2yWz2j55.js";var aa={},Xo=eK({dialog:"closed",link:aa,onAccessSettled:GM,onAdminSettingsAccessRead:GM,onClosed:GM,onSentToAdminSettings:GM});export{Xo,aa};

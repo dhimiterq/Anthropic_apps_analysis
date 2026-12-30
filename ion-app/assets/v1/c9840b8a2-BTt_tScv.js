@@ -1,0 +1,1 @@
+import{fX}from"./ceff75ef7-D0qPDuVA.js";var XW=fX("google.type.Date","year:I month:I day:I");export{XW};

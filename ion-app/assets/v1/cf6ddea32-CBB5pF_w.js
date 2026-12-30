@@ -1,0 +1,1 @@
+import{iU,p5,t3}from"./shared-160-CCG7klEo.js";function ld(){let e=navigator.userAgent,t=/(?:Electron|ClaudeDesktop)\//.test(e)?p5(e):null;return t!==null&&!t3(t.version,">=2.110.0",{includePrerelease:!0})}function hk(){return ld()||iU()}function i$(){return typeof HTMLIFrameElement<"u"&&"credentialless"in HTMLIFrameElement.prototype&&!hk()}export{i$};

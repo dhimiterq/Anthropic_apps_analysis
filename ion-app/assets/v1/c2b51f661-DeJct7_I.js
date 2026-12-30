@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{NH}from"./shared-27-B_MzDGeF.js";import{fw}from"./shared-31-BhJyYv_k.js";function Bp(e){let $=J9(2);return N1($,0,e,0)||($[1]=c9(NH,{...e,actionsGate:fw}))}export{Bp as SessionLinkRowMenu};

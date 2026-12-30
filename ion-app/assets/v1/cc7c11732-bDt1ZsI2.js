@@ -1,0 +1,1 @@
+import{ps}from"./shared-0-Daxxal_x.js";var Ub=ps("claudeai.read_aloud.completed",{version:25});export{Ub};

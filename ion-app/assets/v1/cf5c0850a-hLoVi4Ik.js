@@ -1,0 +1,1 @@
+import{Hj}from"./c06cf64bb-B8GcknxA.js";var Bi=new Set(["motion"]);function Dz(e,t){return Hj.getState().buckets[e]?.messages.getSnapshot().findLast(e=>e.type==="system"&&e.subtype==="init"&&(t===void 0||e.view_mode===t)&&!("parent_tool_use_id"in e&&e.parent_tool_use_id))}export{Bi,Dz};

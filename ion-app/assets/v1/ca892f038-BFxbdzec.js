@@ -1,0 +1,1 @@
+import{BM}from"./cc8498a90-CrQv9k30.js";var wm=class{constructor(e){this.init=e,this.records=this.init()}static{BM(this,"ImperativeState")}reset(){this.records=this.init()}};export{wm};

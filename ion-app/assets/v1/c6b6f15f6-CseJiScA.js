@@ -1,0 +1,1 @@
+var BH=null;function sb(e){return BH=e,()=>{BH=null}}export{BH,sb};

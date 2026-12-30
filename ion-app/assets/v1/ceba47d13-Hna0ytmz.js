@@ -1,0 +1,1 @@
+import{sC}from"./shared-160-CCG7klEo.js";function PH(e){return sC(e)&&typeof e.path=="string"}export{PH};

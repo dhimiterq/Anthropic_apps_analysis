@@ -1,0 +1,1 @@
+var mG=new Map;function p2(e){mG.delete(e)}function bP(e,{heartbeatMs:t,dialedMono:n=-1/0,askedWall:r}={}){mG.delete(e)}export{p2 as endQuietStreamWatch,bP as watchQuietStream};

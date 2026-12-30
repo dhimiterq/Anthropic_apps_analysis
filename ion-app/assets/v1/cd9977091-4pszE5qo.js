@@ -1,0 +1,1 @@
+import{Kw}from"./vendor-frame-D-57CNVp.js";import{NP,hg}from"./shared-0-Daxxal_x.js";function cq(){return!hg()}function rp(){return Kw(NP,cq)}export{rp};

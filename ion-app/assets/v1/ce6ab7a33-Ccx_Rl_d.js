@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/v1/shared-styles-BqjzLc7B.css"])))=>i.map(i=>d[i]);
+import{Qr}from"./preload-helper-Cqjv7OJC.js";import{Nl,Ys}from"./shared-160-CCG7klEo.js";import{rI}from"./shared-0-Daxxal_x.js";import{Yn}from"./shared-1-ocX01mgy.js";function Wr(e){return e.ownPathname?.()??Nl()}function UD(e,t){return Wr(t)===e&&(!!t.ownPathname?.()||!Yn())}var Id=Ys(null),UU=rI({id:"majestic_starlight_body",tier:"T3",load:()=>Qr(()=>import("./c0a58a002-DRjEcdv2.js"),__vite__mapDeps([0]))});export{Id,UD,UU,Wr};

@@ -1,0 +1,1 @@
+import"./shared-160-CCG7klEo.js";import"./shared-1-ocX01mgy.js";import"./c3547e30a-CiiioU5H.js";function Qx(e){return e.startsWith("The person has one of your Word files open")}var sy=new Map;export{Qx,sy};

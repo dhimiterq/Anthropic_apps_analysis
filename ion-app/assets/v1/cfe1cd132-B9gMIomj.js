@@ -1,0 +1,4 @@
+import"./shared-3-Cm9yW42Q.js";import"./shared-0-Daxxal_x.js";import{ah,jL,jT}from"./c1128a44c-BDLkMc_6.js";import{Ui,he}from"./c4d199b75-Fq9AM9af.js";import{Mp}from"./ca8b34310-CB0m1DNV.js";import"./c98ab6e79-D8r_CrRd.js";function Tn(e,t){var n=e.items.flatMap(e=>(e.kind==="video"||e.kind==="file")&&e.path||e.kind==="pathImage"?[`@"${e.path}"`]:[]).join(" "),r=he(t),i=r.startsWith("<!-- attach")?`
+`:"";return n?ah(n,i+r):r}function tk(e,t){var n=e.items.flatMap(e=>e.kind==="commentSummon"&&e.unmarked?[e.raw]:e.kind==="text"?[jT(Ui(e.text,{peel:t?.peel===!0&&Mp(e),reply:e.rawReplyLead===!0},"keepFileLabel"))]:e.kind==="bash"?[`! ${e.command}`]:e.kind==="elementContext"&&e.view.sentNote!==void 0?[e.view.sentNote]:[]).join(`
+
+`);return jL(n)}export{Tn,tk};

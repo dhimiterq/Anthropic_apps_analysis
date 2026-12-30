@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{Pg}from"./cbdcd8cf9-wZSPFBz0.js";import{l3}from"./c7b4a7655-9iWHczXG.js";function RP(e){let $=J9(2);return N1($,0,e,0)||($[1]=c9(l3,{...e,copy:Pg}))}export{RP};

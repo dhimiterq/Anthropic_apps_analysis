@@ -1,0 +1,1 @@
+import{Kh}from"./shared-160-CCG7klEo.js";import{GM,MQ,MS,Sa,_C}from"./shared-21-CkGOC4Kb.js";var HD=Sa(()=>{let e=_C({title:MQ(Kh),description:Kh,bullets:GM(MS(GM(Kh),12))});return _C({title:Kh,options:MQ(MS(e,8)),summary:Kh})});export{HD};

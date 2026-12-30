@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import{BP}from"./shared-160-CCG7klEo.js";import"./shared-1-ocX01mgy.js";function WF(){return BP().activeOrganization?.plan_display_name??void 0}export{WF};

@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import{a_,nV}from"./shared-160-CCG7klEo.js";function kO(e){return a_(e)??e}var Y8=nV(()=>({}));function rS(e,t){let n=kO(e);Y8.read()[n]!=="twoPage"&&Y8.set({...Y8.read(),[n]:t})}var m7=nV(()=>0);function B8(){m7.set(m7.read()+1)}export{B8,Y8,kO,m7,rS};

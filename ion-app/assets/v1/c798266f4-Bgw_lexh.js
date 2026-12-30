@@ -1,0 +1,4 @@
+import{FR,Ne,wM}from"./c33ee3014-jrSLj5TW.js";import{Xu}from"./c643f6a6d-xlbhAnGf.js";import{t as c1}from"./c5a058668-DC44XcRn.js";
+/*!*/
+async function zL(e){if(typeof __DIFFS_WORKER__<"u"?__DIFFS_WORKER__:Xu())throw Error(`resolveLanguage("${e}") cannot be called from a worker context. Languages must be pre-resolved on the main thread and passed to the worker via the resolvedLanguages parameter.`);let t=FR.get(e);if(t!=null)return t;let n=(async()=>{let t=Ne.get(e);if(t==null&&Object.prototype.hasOwnProperty.call(c1,e)&&(t=c1[e]),t==null)throw Error(`resolveLanguage: "${e}" not found in bundled or custom languages`);let{default:n}=await t(),r={name:e,data:n};return wM.has(e)||wM.set(e,r),r})();FR.set(e,n);try{return await n}finally{FR.get(e)===n&&FR.delete(e)}}function Sp(e){return wM.get(e)??zL(e)}export{Sp,zL};
+/*! Changed by Anthropic on 2026-12-01: @pierre/diffs@1.6.1 */

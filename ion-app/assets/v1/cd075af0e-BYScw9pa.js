@@ -1,0 +1,1 @@
+import"./shared-160-CCG7klEo.js";import"./shared-0-Daxxal_x.js";function QJ(e){let{message:t}=e;return typeof t=="object"&&t&&"content"in t?t.content:void 0}export{QJ};

@@ -1,0 +1,1 @@
+var qR=/^https?:\/\/([^/]+)\/([^/]+)\/([^/]+)\/(issues|pull)\/(\d{1,9})\b/;function i_(e){return e==="github.com"}function M7(e){return e.toLowerCase().replace(/^www\./,"")}function C8(e){var t=qR.exec(e);return t?{host:M7(t[1]),owner:t[2],repo:t[3],kind:t[4],number:Number(t[5])}:null}export{C8,M7,i_,qR};

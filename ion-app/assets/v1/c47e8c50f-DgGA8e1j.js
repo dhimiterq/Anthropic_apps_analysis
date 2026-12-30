@@ -1,0 +1,1 @@
+import{Se}from"./vendor-frame-D-57CNVp.js";import{G1,J9}from"./shared-frame-DZwuy5f1.js";import{sf}from"./shared-18-CABtsjkM.js";function er(e){let $=J9(1),{className:t,children:n}=e,r=sf()?"section":"main";return G1($,0,Se(r,t,n))}export{er};

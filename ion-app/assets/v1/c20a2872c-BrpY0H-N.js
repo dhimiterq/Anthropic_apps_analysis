@@ -1,0 +1,1 @@
+import{II}from"./shared-160-CCG7klEo.js";import{Vc,br}from"./c1b5a7c24-_Do-nLmd.js";function VX(e,t){let n=II(e)?e:{};return br("browser_batch",n)!==void 0||Vc("browser_batch",n).includes(t)}export{VX as batchMayRun};

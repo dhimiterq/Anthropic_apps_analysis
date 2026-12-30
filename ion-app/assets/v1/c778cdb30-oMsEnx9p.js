@@ -1,0 +1,1 @@
+import{c9}from"./vendor-frame-D-57CNVp.js";import{J9,N1}from"./shared-frame-DZwuy5f1.js";import{h2}from"./shared-18-CABtsjkM.js";var MZ=h2.__built("cai_lovely_flame");function WG(e){let $=J9(2);return N1($,0,e,0)||($[1]=c9(MZ,{...e,gatedFallback:null,gatedErrorFallback:null,gatedUnasked:!0}))}export{WG as LovelyFlameMeeting};

@@ -1,0 +1,1 @@
+import{Fn,Pr,Zz}from"./c9785bf41-CzOE9nr2.js";function mU(e){var t=new Set;if(e==="")return t;var n=Pr(e);for(let[r,i]of Zz)(r.startsWith(e)||n.includes(r))&&t.add(i);return t}export{mU as iconsForSearch,Fn as projectAppearanceFromName};

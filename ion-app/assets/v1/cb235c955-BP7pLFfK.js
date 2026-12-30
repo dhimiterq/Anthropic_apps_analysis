@@ -1,0 +1,1 @@
+var jj="Widget",HF=e=>e.replaceAll("no claude.ai page","no Claude app page").replace(/(^|\. )claude\.ai/g,"$1The Claude app").replaceAll("claude.ai","the Claude app"),xh="Listing the widget's tools was stopped.";export{HF,jj,xh};

@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import"./shared-frame-DZwuy5f1.js";import"./shared-160-CCG7klEo.js";import"./shared-1-ocX01mgy.js";import"./shared-18-CABtsjkM.js";import"./ca53132bd-JIW30jH7.js";var Ql={connect:"grid gap-lg @4xl:grid-cols-[minmax(0,1fr)_16rem]",settings:"grid gap-lg"};export{Ql};

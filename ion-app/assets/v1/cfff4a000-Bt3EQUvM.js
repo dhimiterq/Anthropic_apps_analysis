@@ -1,0 +1,1 @@
+import{BM}from"./cc8498a90-CrQv9k30.js";var Aa=BM((e,t,n)=>{let r=new Set,i=t;for(;i!==void 0&&!r.has(i);){if(i===e)return!0;r.add(i),i=n(i)}return!1},"wouldCreateContainmentCycle");export{Aa};

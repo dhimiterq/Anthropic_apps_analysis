@@ -1,0 +1,1 @@
+import"./vendor-frame-D-57CNVp.js";import{sD}from"./vendor-all-0-BJH-1qz0.js";var V6=sD({defaultMessage:"Message couldn\u2019t be sent. Try again.",id:"Z/j4hcuCOj"}),jQ=sD({defaultMessage:"Message wasn\u2019t sent because it was written under another account. You can discard it.",id:"ADgqIclZx4"});export{V6,jQ};

@@ -1,0 +1,1 @@
+import{Eh}from"./shared-160-CCG7klEo.js";var $L="claude-activation-spent",ND={targetOrigin:"/",delegate:"fullscreen"};function ms(e){e.source===window&&e.data===$L&&e.stopImmediatePropagation()}function iP(e){if(!Eh(e))return!1;e.addEventListener("message",ms,!0);try{e.postMessage($L,ND)}catch{}return!e.navigator.userActivation.isActive}export{iP};

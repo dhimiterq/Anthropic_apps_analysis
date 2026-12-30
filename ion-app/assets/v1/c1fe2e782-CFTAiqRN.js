@@ -1,0 +1,1 @@
+import{h as Dn}from"./c477e0dc6-BCVc1b9P.js";function B0(e){return typeof e=="object"&&!!e&&!("intag"in e&&e.intag)&&!("incomment"in e&&e.incomment)}var ZH={...Dn,token(e,t){return B0(t)&&e.eat("#")?null:Dn.token(e,t)},languageData:{commentTokens:{block:{open:"{#",close:"#}"}}}};export{ZH as jinja};

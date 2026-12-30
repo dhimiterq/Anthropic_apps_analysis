@@ -1,0 +1,1 @@
+import"./shared-frame-DZwuy5f1.js";import{nV}from"./shared-160-CCG7klEo.js";var fl=nV(()=>new Map);function R$(e,t){return fl.set(new Map(fl.read()).set(e,t)),()=>{var n=new Map(fl.read());n.get(e)===t&&n.delete(e)&&fl.set(n)}}export{R$,fl};

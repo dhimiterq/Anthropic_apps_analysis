@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";var _S=M7(cy("pickerTriggerName","{label}: {value}","TZPy/C/d14"));function XI(e,t,n){return e.formatMessage(_S.pickerTriggerName,{label:t,value:n})}export{XI};

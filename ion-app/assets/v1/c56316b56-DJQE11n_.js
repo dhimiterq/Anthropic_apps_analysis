@@ -1,0 +1,1 @@
+import"./c8a6f6ac3-l8s8dC0r.js";import{d8}from"./c0d4bdf18-fboQiPW4.js";import{Zt}from"./vendor-frame-D-57CNVp.js";function GB(e,t,n){var{0:r,1:i}=Zt(null);return t&&r===e!==n&&i(n?e:null),!t&&e!==null&&r===e}function xA(e){return GB(e,d8(e,uZ),d8(e,QV))}function QV(e){return e?.pendingTurn?.interrupting===!0}function uZ(e){return!!e?.pendingTurn}export{xA};

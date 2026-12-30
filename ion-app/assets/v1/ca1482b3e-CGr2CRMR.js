@@ -1,0 +1,1 @@
+import{cy}from"./vendor-frame-D-57CNVp.js";import{M7}from"./vendor-all-0-BJH-1qz0.js";var jc=M7(cy("press","Press ignored: the screen just changed. Check it, wait a few seconds, then press again.","m47Oc3oPeK","aside","Press ignored. Move to the button, then press it.","wXMJfaZBB1"));export{jc};

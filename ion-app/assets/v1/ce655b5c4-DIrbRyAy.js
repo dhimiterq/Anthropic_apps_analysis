@@ -1,0 +1,1 @@
+import{P_,Ws,Yp,g7,it,yP}from"./vendor-zod-B0qOzKqy.js";import"./vendor-frame-D-57CNVp.js";import{II}from"./shared-160-CCG7klEo.js";Yp(()=>it({plugins:Ws(g7(II)),has_more:yP().optional(),next_page:P_().nullish(),described_version:P_().optional()}));export{};

@@ -1,0 +1,1 @@
+import"./shared-frame-DZwuy5f1.js";import{Qa}from"./shared-160-CCG7klEo.js";import"./cb76d1384-BM7lXi6U.js";import"./c3eae64fd-BEuwWkzO.js";var X0=/^(auto|scroll|hidden|clip)$/;function kA(e,t){for(let n=e;n&&n!==t;n=n.parentElement){let{overflowX:e}=Qa(n).getComputedStyle(n);if(X0.test(e))return n}return null}function mt(e){return kA(e,null)}export{X0,kA,mt};

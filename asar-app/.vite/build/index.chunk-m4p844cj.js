@@ -1,0 +1,3 @@
+(function (exports, require, module, __filename, __dirname) { "use strict";try{(function(){var e=typeof window<"u"?window:typeof global<"u"?global:typeof globalThis<"u"?globalThis:{},t="Error\n      at x ("+__filename+":1:1)";t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="ef177a4c-adaf-4ec5-abed-ed001b709528",e._sentryDebugIdIdentifier="sentry-dbid-ef177a4c-adaf-4ec5-abed-ed001b709528")})()}catch{}require("./index.chunk-f5nm5rfn.js");const e=require("./index.chunk-5xh687h2.js");exports.promptForSiteCheckApproval=function(){e.E9(e.xfn[e.Gfn()],e.GAn().formatMessage({defaultMessage:"Approve to let Claude use websites",id:"3Po0wqmC1M"}))};
+//# sourceMappingURL=index.chunk-m4p844cj.js.map
+}).apply(this,arguments);
